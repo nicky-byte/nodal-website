@@ -212,3 +212,10 @@
 /* The body is see-through too so the stars (z-index -1) are not painted over; the page's black comes from html. */
 html { background-color: var(--blue); }
 body { background-color: transparent; }
+/* The deck's clips keep their own shape (the photo clip is 4:3, the call clip square). */
+.deck-card .files-video { object-fit: contain; -webkit-mask-image: none; mask-image: none; }
+/* The photo clip is cropped tight top and bottom: fade those edges into the card. */
+.deck-card .photo-video {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 88%, transparent 100%);
+}

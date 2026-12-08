@@ -85,7 +85,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/v5d/site.css?v=4">
-  <link rel="stylesheet" href="/assets/v5d/nodal.css?v=5">
+  <link rel="stylesheet" href="/assets/v5d/nodal.css?v=7">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -240,12 +240,7 @@
 
               <div class="deck-stage" data-ui>
                 <div class="deck-scene is-active" id="deck-scene-dock" role="tabpanel" aria-labelledby="deck-tab-dock" data-scene="dock">
-                  <div class="scene-shot scene-shot-phone">
-                    <div class="device-shell" data-hw="iphone">
-                      <div class="device-screen"><img src="/assets/media/photo.webp" width="1206" height="2622" alt="Nodal describing a photo of a lake cabin" loading="lazy"></div>
-                      <img class="device-bezel" src="/assets/v5d/bezel-iphone18pro-silver.webp" width="728" height="1500" alt="" decoding="async">
-                    </div>
-                  </div>
+                  <canvas class="files-video photo-video" id="photo-canvas" width="1200" height="900" style="background-image:url(/assets/v5d/photo-frames/f001.webp?v=1)" role="img" aria-label="Nodal answering &quot;What is in this photo?&quot; about a picture of cabins by a lake."></canvas>
                 </div>
 
                 <div class="deck-scene" id="deck-scene-menu" role="tabpanel" aria-labelledby="deck-tab-menu" data-scene="menu" hidden>
@@ -258,12 +253,7 @@
                 </div>
 
                 <div class="deck-scene" id="deck-scene-keys" role="tabpanel" aria-labelledby="deck-tab-keys" data-scene="keys" hidden>
-                  <div class="scene-shot scene-shot-phone">
-                    <div class="device-shell" data-hw="iphone">
-                      <div class="device-screen"><img src="/assets/media/call.webp" width="1206" height="2622" alt="A hands-free voice call with Nodal, Listening" loading="lazy"></div>
-                      <img class="device-bezel" src="/assets/v5d/bezel-iphone18pro-silver.webp" width="728" height="1500" alt="" decoding="async">
-                    </div>
-                  </div>
+                  <canvas class="files-video" id="files-canvas" width="900" height="900" style="background-image:url(/assets/v5d/call-frames/f001.webp?v=1)" role="img" aria-label="A hands-free voice call in Nodal: the reply on screen, with Speaker, Mute and End."></canvas>
                 </div>
               </div>
             </div>
@@ -448,7 +438,7 @@
     </div>
   </footer>
 
-  <script src="/assets/v5d/main.js?v=5" defer></script>
+  <script src="/assets/v5d/main.js?v=6" defer></script>
   <script src="/assets/v5d/stars.js?v=1" defer></script>
 </body>
 </html>

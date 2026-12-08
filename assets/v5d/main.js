@@ -329,7 +329,7 @@
 
   /* Your Mac in Files card: the Files recording as still frames on a canvas, drawn by scroll position. */
   var FILES_FRAMES = 120;
-  var FILES_V = 5;
+  var FILES_V = 1;
   var filesCanvas = document.getElementById('files-canvas');
   var filesCtx = filesCanvas ? filesCanvas.getContext('2d') : null;
   var filesImgs = new Array(FILES_FRAMES);
@@ -375,7 +375,54 @@
           img.onerror = function () { settle(false); };
           filesImgs[i] = img;
           var n = String(i + 1); while (n.length < 3) n = '0' + n;
-          img.src = '/assets/v5d/files-frames/f' + n + '.webp?v=' + FILES_V;
+          img.src = '/assets/v5d/call-frames/f' + n + '.webp?v=' + FILES_V;
+        })(order[next++]);
+      }
+    })();
+  }
+
+  /* Ask about a photo card: the photo clip as still frames on a canvas, drawn by scroll position. */
+  var PHOTO_FRAMES = 120, PHOTO_V = 1;
+  var photoCanvas = document.getElementById('photo-canvas');
+  var photoCtx = photoCanvas ? photoCanvas.getContext('2d') : null;
+  var photoImgs = new Array(PHOTO_FRAMES), photoDrawn = -1, photoStarted = false, photoLast = 0;
+
+  function drawPhoto(p) {
+    if (!photoCtx) return;
+    photoLast = p;
+    var want = Math.round(clamp01(p) * (PHOTO_FRAMES - 1)), idx = -1;
+    for (var d = 0; d < PHOTO_FRAMES && idx < 0; d++) {
+      if (photoImgs[want - d] && photoImgs[want - d].__ok) idx = want - d;
+      else if (photoImgs[want + d] && photoImgs[want + d].__ok) idx = want + d;
+    }
+    if (idx < 0 || idx === photoDrawn) return;
+    photoCtx.clearRect(0, 0, photoCanvas.width, photoCanvas.height);
+    photoCtx.drawImage(photoImgs[idx], 0, 0, photoCanvas.width, photoCanvas.height);
+    if (photoDrawn < 0) photoCanvas.style.backgroundImage = 'none';
+    photoDrawn = idx;
+  }
+
+  function loadPhotoFrames() {
+    if (!photoCanvas || photoStarted) return;
+    photoStarted = true;
+    var seen = {}, order = [];
+    [16, 8, 4, 2, 1].forEach(function (step) {
+      for (var i = 0; i < PHOTO_FRAMES; i += step) if (!seen[i]) { seen[i] = 1; order.push(i); }
+    });
+    if (!seen[PHOTO_FRAMES - 1]) order.splice(1, 0, PHOTO_FRAMES - 1);
+    var next = 0, active = 0;
+    (function pump() {
+      while (active < 6 && next < order.length) {
+        (function (i) {
+          active++;
+          var img = new Image();
+          img.decoding = 'async';
+          var settle = function (ok) { img.__ok = ok; active--; if (ok) { photoDrawn = -1; drawPhoto(photoLast); } pump(); };
+          img.onload = function () { if (img.decode) img.decode().then(function () { settle(true); }, function () { settle(true); }); else settle(true); };
+          img.onerror = function () { settle(false); };
+          photoImgs[i] = img;
+          var n = String(i + 1); while (n.length < 3) n = '0' + n;
+          img.src = '/assets/v5d/photo-frames/f' + n + '.webp?v=' + PHOTO_V;
         })(order[next++]);
       }
     })();
@@ -419,6 +466,8 @@
 
     // Keys and menu shots drift gently while their part of the journey scrolls by.
     function drift(p) {
+      // The photo card plays its clip over the Dock's share of the journey.
+      drawPhoto(clamp01((p - DECK_STOPS.dock[0]) / (DECK_STOPS.dock[1] - DECK_STOPS.dock[0])));
       ['keys', 'menu'].forEach(function (k) {
         var sc = deck.querySelector('.deck-scene[data-scene="' + k + '"] .scene-shot') || deck.querySelector('.deck-scene[data-scene="' + k + '"] .files-video');
         if (!sc) return;
@@ -444,7 +493,7 @@
     }
 
     function onScroll() {
-      if (!menuStarted && pin.getBoundingClientRect().top < (window.innerHeight || 800) * 2) { loadMenuFrames(); loadFilesFrames(); }
+      if (!menuStarted && pin.getBoundingClientRect().top < (window.innerHeight || 800) * 2) { loadMenuFrames(); loadFilesFrames(); loadPhotoFrames(); }
       var p = scrubProgress();
       show(keyFor(p));
       if (!(reduceMotion && reduceMotion.matches)) drift(p);
