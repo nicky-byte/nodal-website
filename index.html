@@ -9,7 +9,7 @@
   <title>Nodal: Private Offline AI Chat for iPhone</title>
   <meta name="description" content="Private AI that runs on your iPhone. Chat, ask about photos, make images and music, and hear text read aloud. Works offline, no account.">
   <link rel="canonical" href="https://usenodal.app/">
-  <meta name="theme-color" content="#0A1F3D">
+  <meta name="theme-color" content="#050608">
   <meta name="apple-itunes-app" content="app-id=6807143481">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nodal: Private Offline AI Chat">
@@ -79,8 +79,8 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="/assets/v5d/site.css?v=2">
-  <link rel="stylesheet" href="/assets/v5d/nodal.css?v=2">
+  <link rel="stylesheet" href="/assets/v5d/site.css?v=3">
+  <link rel="stylesheet" href="/assets/v5d/nodal.css?v=4">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -157,8 +157,8 @@
 
   <main id="main">
     <!-- 1. HERO BAND: headline and the phone, then the moments on the same navy -->
-    <section class="film film-static" id="film">
-      <div class="film-track">
+    <section class="film" id="film">
+      <div class="film-track" id="film-track">
         <div class="film-stage">
           <div class="film-copy" id="film-copy-block">
             <h1 class="hero-title film-title"><span class="film-kicker">Private AI for iPhone</span><span class="film-title-main">Your AI just learned how to work in airplane mode</span></h1>
@@ -166,13 +166,9 @@
             <div class="get-stack film-badge">
               <a class="app-store-badge" href="https://apps.apple.com/app/id6807143481"><img src="/assets/app-store-badge-black.svg" width="168" height="56" alt="Download on the App Store"></a>
             </div>
-            <p class="hero-facts">No account. No Nodal server. $6.99 a month, or $16.99 once.</p>
           </div>
-          <div class="hero-phone" role="img" aria-label="Nodal on an iPhone: the Home screen, Ready when you are, with Image, Music and Speak.">
-            <div class="device-shell" data-hw="iphone">
-              <div class="device-screen"><img src="/assets/media/home.webp" width="1206" height="2622" alt=""></div>
-              <img class="device-bezel" src="/assets/v5d/bezel-iphone18pro-silver.webp" width="728" height="1500" alt="" decoding="async">
-            </div>
+          <div class="film-media" role="img" aria-label="Nodal on an iPhone: Home, a question typed on the keyboard, and the answer streaming in, all on the phone.">
+            <canvas class="film-canvas" id="film-canvas" aria-hidden="true"></canvas>
           </div>
         </div>
       </div>
@@ -446,6 +442,6 @@
     </div>
   </footer>
 
-  <script src="/assets/v5d/main.js?v=3" defer></script>
+  <script src="/assets/v5d/main.js?v=4" defer></script>
 </body>
 </html>
