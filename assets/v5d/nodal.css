@@ -217,3 +217,5 @@ body { background-color: transparent; }
 .deck-card .photo-video { object-fit: cover; }
 /* Ask about a photo sits on the app's blue, like Traversal's Dock card. */
 .deck[data-active="dock"] { --deck-color: #0a84ff; }
+/* No fade on Nodal's clips: the phone runs across the left edge, so a fade looked like a blur. */
+.deck-card .files-video { -webkit-mask-image: none; mask-image: none; }
