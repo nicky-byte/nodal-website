@@ -5,7 +5,7 @@
       App Store links, so App Store Connect can count the downloads and sales that came from Meta. */
 (function () {
   'use strict';
-  var PIXEL_ID = '';                 // set once the Meta dataset exists
+  var PIXEL_ID = '3280450518810650';                 // set once the Meta dataset exists
   var APPLE_PT = '';                 // App Store Connect provider token (pt)
   var KEY = 'nodal-consent';
 
