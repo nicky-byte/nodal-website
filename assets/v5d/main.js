@@ -329,7 +329,7 @@
 
   /* Your Mac in Files card: the Files recording as still frames on a canvas, drawn by scroll position. */
   var FILES_FRAMES = 120;
-  var FILES_V = 1;
+  var FILES_V = 2;
   var filesCanvas = document.getElementById('files-canvas');
   var filesCtx = filesCanvas ? filesCanvas.getContext('2d') : null;
   var filesImgs = new Array(FILES_FRAMES);
@@ -382,7 +382,7 @@
   }
 
   /* Ask about a photo card: the photo clip as still frames on a canvas, drawn by scroll position. */
-  var PHOTO_FRAMES = 120, PHOTO_V = 1;
+  var PHOTO_FRAMES = 120, PHOTO_V = 2;
   var photoCanvas = document.getElementById('photo-canvas');
   var photoCtx = photoCanvas ? photoCanvas.getContext('2d') : null;
   var photoImgs = new Array(PHOTO_FRAMES), photoDrawn = -1, photoStarted = false, photoLast = 0;

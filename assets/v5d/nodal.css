@@ -226,3 +226,7 @@ body { background-color: transparent; }
   .deck-card .photo-video { left: 0; right: 0; width: 100%; object-fit: cover; object-position: 60% 50%; }
   .deck-card .deck-stage { overflow: hidden; }
 }
+/* On wide screens the photo clip's phone reaches under the caption: keep the words on top and legible. */
+@media (min-width: 960px) {
+  .deck-card .deck-caption { position: relative; z-index: 3; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35); }
+}
