@@ -214,8 +214,15 @@ html { background-color: var(--blue); }
 body { background-color: transparent; }
 /* Deck clips, as on Traversal: each fills the card's square from the right, soft toward the text.
    The photo clip is 4:3, so it is cropped to the square instead of shrinking inside it. */
-.deck-card .photo-video { object-fit: cover; }
+.deck-card .photo-video { object-fit: contain; left: auto; right: 0; width: 133.34%; }
+.deck-card .deck-scene[data-scene="dock"] { overflow: visible; }
+.deck-card .deck-stage { overflow: visible; }
 /* Ask about a photo sits on the app's blue, like Traversal's Dock card. */
 .deck[data-active="dock"] { --deck-color: #0a84ff; }
 /* No fade on Nodal's clips: the phone runs across the left edge, so a fade looked like a blur. */
 .deck-card .files-video { -webkit-mask-image: none; mask-image: none; }
+@media (max-width: 959px) {
+  /* Phones: the card is the square itself, so the photo clip fills it instead of reaching left. */
+  .deck-card .photo-video { left: 0; right: 0; width: 100%; object-fit: cover; object-position: 60% 50%; }
+  .deck-card .deck-stage { overflow: hidden; }
+}
