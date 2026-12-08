@@ -1,0 +1,4 @@
+/* Nodal guide pages: phone screenshots sit at phone size, centred, with the screen's own rounded corners. */
+body.article-page figure.phone { max-width: 300px; margin-inline: auto; }
+body.article-page figure.phone img { border-radius: 36px; border: 2px solid var(--ink); background: #fff; }
+body.article-page figure.phone figcaption { text-align: center; }

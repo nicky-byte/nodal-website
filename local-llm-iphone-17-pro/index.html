@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Local LLM on iPhone 17 Pro: Models That Fit</title>
+<meta name="description" content="The iPhone 17 Pro runs every local model in Nodal, up to Gemma 4 E4B. How to choose a large model, what each takes in storage, and how to time it.">
+<link rel="canonical" href="https://usenodal.app/local-llm-iphone-17-pro/">
+<meta name="theme-color" content="#050608">
+<meta name="color-scheme" content="only light">
+<meta name="apple-itunes-app" content="app-id=6807143481">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nodal: Private Offline AI Chat">
+<meta property="og:title" content="Local LLM on iPhone 17 Pro: Models That Fit">
+<meta property="og:description" content="The iPhone 17 Pro runs every local model in Nodal. How to choose a large model, storage, and how to time it.">
+<meta property="og:url" content="https://usenodal.app/local-llm-iphone-17-pro/">
+<meta property="og:image" content="https://usenodal.app/assets/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://usenodal.app/assets/media/og.jpg">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=2">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/v5d/site.css?v=4">
+<link rel="stylesheet" href="/assets/v5d/article.css?v=1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Nodal",
+          "item": "https://usenodal.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://usenodal.app/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Local LLMs on iPhone 17 Pro",
+          "item": "https://usenodal.app/local-llm-iphone-17-pro/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Local LLMs on iPhone 17 Pro: choosing a large model",
+      "description": "The iPhone 17 Pro runs every local model in Nodal. How to choose a large model, storage, and how to time it.",
+      "image": "https://usenodal.app/assets/media/og.jpg",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "mainEntityOfPage": "https://usenodal.app/local-llm-iphone-17-pro/",
+      "author": {
+        "@type": "Organization",
+        "name": "Nodal",
+        "url": "https://usenodal.app/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Nodal",
+        "url": "https://usenodal.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://usenodal.app/assets/logo-512.png"
+        }
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Nodal: Private Offline AI Chat",
+      "alternateName": "Nodal",
+      "operatingSystem": "iOS 18.0 or later",
+      "applicationCategory": "ProductivityApplication",
+      "url": "https://usenodal.app/",
+      "sameAs": [
+        "https://apps.apple.com/app/id6807143481"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Nodal Monthly",
+          "price": "6.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Nodal Lifetime",
+          "price": "16.99",
+          "priceCurrency": "USD"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can the iPhone 17 Pro run local LLMs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The iPhone 17 Pro has at least the 8 GB of memory the largest models need, so it runs every model in Nodal's catalog, including Qwen2.5 7B, Gemma 4 E4B and LFM2.5 8B-A1B."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much memory does the iPhone 17 Pro have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple does not list memory on its spec pages. modelfit.io lists the 17 Pro with 12 GB (checked 2026-12-08). Either figure clears the 8 GB that the largest models in Nodal need."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which large model should I use on an iPhone 17 Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Qwen2.5 7B (4.7 GB) for plain writing and questions, Gemma 4 E4B (6.0 GB) if you also want it to read photos and reason, and Bonsai 8B (1.2 GB) if storage is tight."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast are local models on the iPhone 17 Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nodal's Benchmark screen measures it on your own phone: time to open the model, wait before the first word, and tokens per second, with the same prompt for every model."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Nodal cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nodal is a free download with a paid unlock: 6.99 USD a month or 16.99 USD once. There is no free tier."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="article-page">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="top-nav" id="header">
+  <div class="top-nav-pill">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/icon.png" width="28" height="28" alt="">
+      <span class="brand-name">Nodal</span>
+    </a>
+    <nav class="header-nav" aria-label="Primary">
+      <a href="/guides/">Guides</a>
+      <a href="/alternatives/">Compare</a>
+      <a href="/pricing/">Pricing</a>
+      <a href="/support/">Help</a>
+    </nav>
+    <a class="nav-download" href="https://apps.apple.com/app/id6807143481">Download</a>
+  </div>
+</header>
+
+<main id="main">
+  <p class="crumbs"><a href="/">Nodal</a> / <a href="/guides/">Guides</a> / Local LLMs on iPhone 17 Pro</p>
+  <h1>Local LLMs on iPhone 17 Pro</h1>
+  <p class="meta-line">Published 2026-12-08. Last checked 2026-12-08. Written for iPhone on iOS 18 or later.</p>
+
+  <p>The iPhone 17 Pro has at least the 8 GB of memory that the largest local models need, so it runs every model in Nodal's catalog, from the 0.2 GB LFM2.5 350M to the 6.0 GB Gemma 4 E4B. The real choice on a 17 Pro is which large model to keep, since several of them each take 4 to 6 GB of storage.</p>
+  <p>Apple does not print memory figures on its iPhone spec pages. modelfit.io lists the iPhone 17 Pro with 12 GB (checked 2026-12-08). Either way the phone clears the 8 GB line, which is the highest requirement of any model in Nodal. The same applies to the iPhone 17 Pro Max.</p>
+
+  <h2>What the 17 Pro can run</h2>
+  <p>Nodal rates every model by its file size: under 2.5 GB runs on any iPhone on iOS 18, 2.5 to 4 GB needs 6 GB of memory, and above 4 GB needs 8 GB. On a 17 Pro no row in the catalog carries a memory warning. Apple Intelligence is also available on the 17 Pro, and when it is turned on, Nodal offers Apple's built-in model as one more chat option with nothing to download.</p>
+
+  <h2>Choosing a large model</h2>
+  <p>With memory out of the way, every large chat model is open to you. These four differ in what they do well, not only in download size:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Model</th><th>Download</th><th>Reads photos</th><th>Thinks</th><th>Licence</th><th>Languages</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Qwen2.5 7B</td><td>4.7 GB</td><td>No</td><td>No</td><td>Apache 2.0</td><td>29</td></tr>
+        <tr><td>Gemma 4 E4B</td><td>6.0 GB</td><td>Yes</td><td>Yes, switchable</td><td>Apache 2.0</td><td>Over 140, per Google's card</td></tr>
+        <tr><td>LFM2.5 8B-A1B</td><td>5.2 GB</td><td>No</td><td>No</td><td>LFM Open License v1.0</td><td>8</td></tr>
+        <tr><td>Bonsai 8B</td><td>1.2 GB</td><td>No</td><td>No</td><td>Apache 2.0</td><td>Not listed by its maker</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>Qwen2.5 7B</strong> is the plain choice for writing and questions. It answers directly, with no thinking step.</li>
+    <li><strong>Gemma 4 E4B</strong> does the most in one file: it reads photos and screenshots, and it can reason before answering, which you can switch off when you want a quick reply. It is also the largest download.</li>
+    <li><strong>LFM2.5 8B-A1B</strong> from Liquid AI is a mixture-of-experts model. Its licence allows commercial use only for organisations under 10 million USD a year in revenue, which matters if you use it for work.</li>
+    <li><strong>Bonsai 8B</strong> from Prism ML stores its weights at 1 bit instead of 4, which is how an 8B model fits in 1.2 GB. Its maker does not list the languages it was trained on.</li>
+  </ul>
+  <p>If you use photos a lot, the dedicated photo models are worth a look too: Qwen3-VL 4B (3.3 GB, 8 GB of memory) reads text in pictures, and Qwen3.5 4B (3.4 GB) reads photos, thinks and was trained on 201 languages and dialects.</p>
+
+  <figure class="phone">
+    <img src="/assets/media/ui/models.webp" width="600" height="1304" alt="Nodal's Models screen in dark mode, listing models by maker: Apple with 1 of 1 downloaded, Alibaba Cloud with 1 of 10 downloaded, then Google, Hugging Face, Liquid AI and Mistral AI" loading="lazy">
+    <figcaption>Browse by maker, or filter to models that read pictures or think.</figcaption>
+  </figure>
+
+  <h2>More than chat</h2>
+  <p>Nodal runs other kinds of model on the phone too. This is what each one takes in storage:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Task</th><th>Model</th><th>Download</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Make an image from a description or a sketch</td><td>Realistic Vision V6.0</td><td>2.1 GB</td></tr>
+        <tr><td>Make a 5 or 10 second melody</td><td>Riffusion</td><td>2.1 GB</td></tr>
+        <tr><td>Read text aloud</td><td>Kokoro voices</td><td>86 MB</td></tr>
+        <tr><td>Read text aloud in your own voice</td><td>Qwen3-TTS 0.6B, High or Low quality</td><td>2.0 GB or 1.7 GB</td></tr>
+        <tr><td>Hear you during a hands-free call</td><td>Moonshine Tiny English</td><td>124 MB</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Add the 0.6 GB safety check that comes with the first download, and a full set with Qwen2.5 7B, Qwen3-VL 4B and everything in this table comes to about 15.1 GB.</p>
+
+  <h2>Long chats and context</h2>
+  <p>Before each reply the model re-reads the conversation, so the longer a chat runs, the more memory and time each answer costs. Nodal sizes the context automatically to the model and the free memory, up to 16,384 tokens, and lets you cap it lower in a model's settings. With a large model on a 17 Pro, a new chat for a new topic keeps replies quick.</p>
+
+  <h2>How fast is it on a 17 Pro?</h2>
+  <p>You will find tokens-per-second claims for the 17 Pro on other sites. This page does not repeat them: we only publish speed numbers measured on a real iPhone, with the app build and the date. To get yours, open <strong>Benchmark</strong> in Nodal's menu and time all your downloaded models. Each run uses the same prompt and shows the time to open the model, the wait before the first word, and tokens per second, so you can see what each step up in size costs on your own phone.</p>
+
+  <h2>Other iPhones</h2>
+  <ul>
+    <li><a href="/local-llm-iphone-16-pro/">iPhone 16 Pro</a>: 8 GB, the same catalog with nothing greyed out.</li>
+    <li><a href="/apple-intelligence-alternative-iphone-15/">iPhone 15 and 15 Plus</a>: 6 GB, no Apple Intelligence.</li>
+    <li><a href="/apple-intelligence-alternative-iphone-14/">iPhone 14</a>: local models instead of Apple Intelligence.</li>
+    <li><a href="/local-llm-iphone/">Every iPhone</a>: the full table of models and memory.</li>
+  </ul>
+
+  <h2>What it costs</h2>
+  <p>Nodal is a free download with a paid unlock: <strong>6.99 USD a month or 16.99 USD once</strong> (App Store, checked 2026-12-08). There is no free tier, and one unlock covers every model and every feature.</p>
+
+  <section class="qa">
+    <h2>Questions people ask</h2>
+    <h3>Can the iPhone 17 Pro run local LLMs?</h3>
+    <p>Yes. The iPhone 17 Pro has at least the 8 GB of memory the largest models need, so it runs every model in Nodal&#x27;s catalog, including Qwen2.5 7B, Gemma 4 E4B and LFM2.5 8B-A1B.</p>
+    <h3>How much memory does the iPhone 17 Pro have?</h3>
+    <p>Apple does not list memory on its spec pages. modelfit.io lists the 17 Pro with 12 GB (checked 2026-12-08). Either figure clears the 8 GB that the largest models in Nodal need.</p>
+    <h3>Which large model should I use on an iPhone 17 Pro?</h3>
+    <p>Qwen2.5 7B (4.7 GB) for plain writing and questions, Gemma 4 E4B (6.0 GB) if you also want it to read photos and reason, and Bonsai 8B (1.2 GB) if storage is tight.</p>
+    <h3>How fast are local models on the iPhone 17 Pro?</h3>
+    <p>Nodal&#x27;s Benchmark screen measures it on your own phone: time to open the model, wait before the first word, and tokens per second, with the same prompt for every model.</p>
+    <h3>How much does Nodal cost?</h3>
+    <p>Nodal is a free download with a paid unlock: 6.99 USD a month or 16.99 USD once. There is no free tier.</p>
+  </section>
+
+  <section class="related">
+    <h2>Next guides to read</h2>
+    <ul>
+      <li><a href="/local-llm-iphone/">Run a local LLM on your iPhone</a></li>
+      <li><a href="/local-llm-iphone-16-pro/">Local LLMs on iPhone 16 Pro</a></li>
+      <li><a href="/iphone-storage-for-ai-models/">iPhone storage for AI models</a></li>
+      <li><a href="/offline-ai-image-generator/">Make images on the phone</a></li>
+    </ul>
+  </section>
+
+  <section class="cta">
+    <h2>Put the 17 Pro's memory to work</h2>
+    <p>6.99 USD a month or 16.99 USD once. iPhone, iOS 18 or later.</p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/app/id6807143481">Download on the App Store</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="/">
+        <img class="brand-mark" src="/assets/icon.png" width="48" height="48" alt="">
+        <span class="brand-name">Nodal</span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul class="footer-col">
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/alternatives/">Compare</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="https://apps.apple.com/app/id6807143481">App Store</a></li>
+        </ul>
+        <ul class="footer-col">
+          <li><a href="/support/">Help</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/terms/">Terms</a></li>
+          <li><a href="mailto:hello@usenodal.app">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-legal">&copy; 2026 Nodal. iPhone is a trademark of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>

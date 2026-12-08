@@ -13,7 +13,7 @@
 - Thinking models that show their reasoning, with thinking on or off
 - Ask about photos and screenshots
 - Make images on the phone with an open diffusion model, including sketch to image
-- Make short music tracks from a description
+- Make short melodies (5 or 10 seconds) from a description
 - Realistic text to speech, saved as audio
 - Your own voice from one short passage, in English and nine more languages
 - Hands-free voice calls
@@ -22,7 +22,37 @@
 ## Pages
 
 - [Home](https://usenodal.app/)
-- [Help](https://nicky-byte.github.io/nodal-support/)
-- [Privacy](https://nicky-byte.github.io/nodal-support/privacy.html)
-- [Terms](https://nicky-byte.github.io/nodal-support/terms.html)
+- [Guides](https://usenodal.app/guides/)
+- [Pricing](https://usenodal.app/pricing/)
+- [Compare](https://usenodal.app/alternatives/)
+- [Help](https://usenodal.app/support/)
+- [Privacy](https://usenodal.app/privacy/)
+- [Terms](https://usenodal.app/terms/)
 - Contact: hello@usenodal.app
+
+## Guides
+
+- [AI App With No Subscription: Pay Once Instead](https://usenodal.app/ai-app-no-subscription/)
+- [AI Without Internet: What Works Offline on iPhone](https://usenodal.app/ai-without-internet/)
+- [Enclave AI Alternative for iPhone: Nodal vs Enclave](https://usenodal.app/alternatives/enclave-ai/)
+- [Locally AI Alternative for iPhone: Nodal vs Locally AI](https://usenodal.app/alternatives/locally-ai/)
+- [PocketPal AI Alternative for iPhone: Nodal vs PocketPal](https://usenodal.app/alternatives/pocketpal-ai/)
+- [Private LLM Alternative for iPhone: Nodal vs Private LLM](https://usenodal.app/alternatives/private-llm/)
+- [Apple Intelligence Alternative for iPhone 14](https://usenodal.app/apple-intelligence-alternative-iphone-14/)
+- [Apple Intelligence Alternative for iPhone 15](https://usenodal.app/apple-intelligence-alternative-iphone-15/)
+- [Does Apple Intelligence Work Offline on iPhone?](https://usenodal.app/does-apple-intelligence-work-offline/)
+- [Draw Things Alternative for iPhone Images](https://usenodal.app/draw-things-alternative/)
+- [iPhone Storage for AI Models: How Much Space They Use](https://usenodal.app/iphone-storage-for-ai-models/)
+- [Local LLM on iPhone 16 Pro: Which Models Fit](https://usenodal.app/local-llm-iphone-16-pro/)
+- [Local LLM on iPhone 17 Pro: Models That Fit](https://usenodal.app/local-llm-iphone-17-pro/)
+- [Local LLM on iPhone: Models, Memory and Storage](https://usenodal.app/local-llm-iphone/)
+- [Offline AI App for iPhone: What Actually Works](https://usenodal.app/offline-ai-app/)
+- [Offline AI for Phones: Which Model Fits Which Phone](https://usenodal.app/offline-ai-for-phones/)
+- [Offline AI for Travel: What to Set Up Before You Fly](https://usenodal.app/offline-ai-for-travel/)
+- [Offline AI Image Generator for iPhone](https://usenodal.app/offline-ai-image-generator/)
+- [Offline AI Music on iPhone: 5 and 10 Second Melodies](https://usenodal.app/offline-ai-music-iphone/)
+- [Offline LLM: What It Is and What Fits on a Phone](https://usenodal.app/offline-llm/)
+- [Private AI With No Account: What That Really Means](https://usenodal.app/private-ai-no-account/)
+- [Private ChatGPT Alternative That Runs on iPhone](https://usenodal.app/private-chatgpt-alternative/)
+- [Voice Cloning on iPhone: Clone Your Voice Offline](https://usenodal.app/voice-cloning-iphone/)
+- [Voice Cloning With No Subscription, On Your iPhone](https://usenodal.app/voice-cloning-no-subscription/)

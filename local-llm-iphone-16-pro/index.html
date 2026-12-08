@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Local LLM on iPhone 16 Pro: Which Models Fit</title>
+<meta name="description" content="The iPhone 16 Pro has 8 GB of memory, enough for every model in Nodal, up to Qwen2.5 7B and Gemma 4 E4B. Sizes, context and storage math.">
+<link rel="canonical" href="https://usenodal.app/local-llm-iphone-16-pro/">
+<meta name="theme-color" content="#050608">
+<meta name="color-scheme" content="only light">
+<meta name="apple-itunes-app" content="app-id=6807143481">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nodal: Private Offline AI Chat">
+<meta property="og:title" content="Local LLM on iPhone 16 Pro: Which Models Fit">
+<meta property="og:description" content="The iPhone 16 Pro has 8 GB of memory, enough for every model in Nodal. Sizes, context and storage math.">
+<meta property="og:url" content="https://usenodal.app/local-llm-iphone-16-pro/">
+<meta property="og:image" content="https://usenodal.app/assets/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://usenodal.app/assets/media/og.jpg">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=2">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/v5d/site.css?v=4">
+<link rel="stylesheet" href="/assets/v5d/article.css?v=1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Nodal",
+          "item": "https://usenodal.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://usenodal.app/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Local LLMs on iPhone 16 Pro",
+          "item": "https://usenodal.app/local-llm-iphone-16-pro/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Local LLMs on iPhone 16 Pro: which models fit",
+      "description": "The iPhone 16 Pro has 8 GB of memory, enough for every model in Nodal. Sizes, context and storage math.",
+      "image": "https://usenodal.app/assets/media/og.jpg",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "mainEntityOfPage": "https://usenodal.app/local-llm-iphone-16-pro/",
+      "author": {
+        "@type": "Organization",
+        "name": "Nodal",
+        "url": "https://usenodal.app/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Nodal",
+        "url": "https://usenodal.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://usenodal.app/assets/logo-512.png"
+        }
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Nodal: Private Offline AI Chat",
+      "alternateName": "Nodal",
+      "operatingSystem": "iOS 18.0 or later",
+      "applicationCategory": "ProductivityApplication",
+      "url": "https://usenodal.app/",
+      "sameAs": [
+        "https://apps.apple.com/app/id6807143481"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Nodal Monthly",
+          "price": "6.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Nodal Lifetime",
+          "price": "16.99",
+          "priceCurrency": "USD"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much memory does the iPhone 16 Pro have for local AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The iPhone 16 Pro has 8 GB of memory. That is enough for every model in Nodal's catalog, including the 8 GB tier: Qwen2.5 7B, Gemma 4 E4B, LFM2.5 8B-A1B and Qwen3-VL 4B."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the largest local LLM I can run on an iPhone 16 Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Nodal, the largest downloads are Gemma 4 E4B (6.0 GB with its photo file), LFM2.5 8B-A1B (5.2 GB) and Qwen2.5 7B (4.7 GB). All of them run on the 16 Pro's 8 GB."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast are local models on the iPhone 16 Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Speed depends on the model and the chat length. Nodal's Benchmark screen times each downloaded model on your own phone and shows the wait before the first word and tokens per second."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do long chats get slower?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The model re-reads the whole conversation before each reply, so a longer chat takes more memory and time. Starting a new chat, or capping the context in the model's settings, speeds it up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Nodal cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nodal is a free download with a paid unlock: 6.99 USD a month or 16.99 USD once. There is no free tier."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="article-page">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="top-nav" id="header">
+  <div class="top-nav-pill">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/icon.png" width="28" height="28" alt="">
+      <span class="brand-name">Nodal</span>
+    </a>
+    <nav class="header-nav" aria-label="Primary">
+      <a href="/guides/">Guides</a>
+      <a href="/alternatives/">Compare</a>
+      <a href="/pricing/">Pricing</a>
+      <a href="/support/">Help</a>
+    </nav>
+    <a class="nav-download" href="https://apps.apple.com/app/id6807143481">Download</a>
+  </div>
+</header>
+
+<main id="main">
+  <p class="crumbs"><a href="/">Nodal</a> / <a href="/guides/">Guides</a> / Local LLMs on iPhone 16 Pro</p>
+  <h1>Local LLMs on iPhone 16 Pro</h1>
+  <p class="meta-line">Published 2026-12-08. Last checked 2026-12-08. Written for iPhone on iOS 18 or later.</p>
+
+  <p>The iPhone 16 Pro has 8 GB of memory, which is enough for every local language model in Nodal's catalog, up to the 6.0 GB Gemma 4 E4B. So on a 16 Pro the question is not whether a model fits, but how much storage you want to give it and how fast you want it to answer.</p>
+  <p>The same goes for the iPhone 16 Pro Max, which also has 8 GB. Everything below is from the model list inside Nodal, an app that runs these models on the iPhone itself.</p>
+
+  <h2>What the 16 Pro can run</h2>
+  <p>Local models are limited by memory first. Nodal sorts its catalog into three tiers: files under 2.5 GB run on any iPhone on iOS 18, files of 2.5 to 4 GB need 6 GB of memory, and files above 4 GB need 8 GB. The 16 Pro sits in the top tier, so nothing in the catalog is greyed out for it. Owners of a 6 GB phone, such as an iPhone 15, can only see the 8 GB models with a note saying they need more memory.</p>
+  <p>The 16 Pro also supports Apple Intelligence. When Apple Intelligence is turned on in Settings, Nodal lists Apple's built-in model as a chat option that needs no download and uses no extra space.</p>
+
+  <h2>The models that make the 16 Pro worth it</h2>
+  <p>These are the models a 6 GB iPhone cannot run or can only just run. They are where an 8 GB phone pulls ahead.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Model</th><th>Download</th><th>Memory needed</th><th>Good to know</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Qwen2.5 7B</td><td>4.7 GB</td><td>8 GB</td><td>The largest Qwen chat model in the app; 29 languages</td></tr>
+        <tr><td>Gemma 4 E4B</td><td>6.0 GB</td><td>8 GB</td><td>Reads photos and can think before answering; Apache 2.0</td></tr>
+        <tr><td>LFM2.5 8B-A1B</td><td>5.2 GB</td><td>8 GB</td><td>A mixture-of-experts model from Liquid AI; its licence limits commercial use to companies under 10 million USD a year in revenue</td></tr>
+        <tr><td>Qwen3-VL 4B</td><td>3.3 GB</td><td>8 GB</td><td>A photo model that reads text in pictures</td></tr>
+        <tr><td>Gemma 4 E2B</td><td>4.1 GB</td><td>6 GB</td><td>Reads photos and thinks; a lighter Gemma 4</td></tr>
+        <tr><td>Qwen3.5 4B</td><td>3.4 GB</td><td>6 GB</td><td>Reads photos, thinks, and was trained on 201 languages and dialects</td></tr>
+        <tr><td>Qwen3 4B</td><td>2.5 GB</td><td>6 GB</td><td>Answers directly without a thinking step</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Download sizes are for the 4-bit files Nodal uses and include the projector file a photo model needs. Below these sit the small models, from 0.2 to 2.1 GB, which also run on the 16 Pro and answer sooner.</p>
+  <p>Some models can "think": they reason in a hidden block before they answer, which helps with maths and planning but makes the reply start later. In Nodal you can switch thinking on or off.</p>
+
+  <figure class="phone">
+    <img src="/assets/media/ui/models.webp" width="600" height="1304" alt="Nodal's Models screen in dark mode, with a search field, filters for Reads pictures and Thinks, and models grouped by maker including Apple, Alibaba Cloud, Google, Hugging Face, Liquid AI and Mistral AI" loading="lazy">
+    <figcaption>Every model in this list fits in the 16 Pro's 8 GB.</figcaption>
+  </figure>
+
+  <h2>Context length: why long chats get slower</h2>
+  <p>A model re-reads the conversation so far before each reply. That working memory is called the context, and it grows with every message. A longer context takes more memory and more time, so the fiftieth message in a chat is slower than the first, on any phone.</p>
+  <p>Nodal sets the context automatically from the model and the free memory, up to 16,384 tokens. In a model's settings you can cap it at 1,024, 2,048, 4,096 or 8,192 tokens: the model then loads faster and uses less memory, but remembers less of a long chat. On a 16 Pro, leaving it on Automatic is the sensible default. When a chat drags, starting a new one is the quickest fix.</p>
+
+  <h2>Storage math</h2>
+  <p>Memory decides what can run; storage decides how many models you keep. Some sample loads for a 16 Pro:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Setup</th><th>What it includes</th><th>Storage</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>One everyday model</td><td>Qwen2.5 1.5B plus the 0.6 GB safety check that comes with the first download</td><td>1.7 GB</td></tr>
+        <tr><td>One large model</td><td>Qwen2.5 7B plus the safety check</td><td>5.3 GB</td></tr>
+        <tr><td>A small and a large model</td><td>Qwen2.5 1.5B, Qwen2.5 7B and the safety check</td><td>6.4 GB</td></tr>
+        <tr><td>Everything at the top size</td><td>Qwen2.5 7B, Qwen3-VL 4B for photos, the image model, the music model, the High quality voice clone, the reading voices, speech recognition and the safety check</td><td>15.1 GB</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Nodal also needs 500 MB of free space left over before it starts a download. Settings shows the storage Nodal's models use, and <strong>Free up space</strong> removes every downloaded model while keeping your chats and any model you imported from Files.</p>
+
+  <h2>How fast is it?</h2>
+  <p>This page has no speed table on purpose. Speed depends on the model, the chat length and how warm the phone is, and we only publish numbers measured on a real iPhone with the app build and date stated. Until then, measure your own: Nodal's <strong>Benchmark</strong> screen times every model you have downloaded with the same prompt and shows the time to open the model, the wait before the first word and tokens per second.</p>
+
+  <h2>Other iPhones</h2>
+  <ul>
+    <li><a href="/local-llm-iphone-17-pro/">iPhone 17 Pro</a>: also at least 8 GB, same catalog.</li>
+    <li><a href="/apple-intelligence-alternative-iphone-15/">iPhone 15 and 15 Plus</a>: 6 GB, so everything up to the 6 GB tier, including the 4B models.</li>
+    <li><a href="/apple-intelligence-alternative-iphone-14/">iPhone 14</a>: no Apple Intelligence, small and mid-size local models.</li>
+    <li><a href="/local-llm-iphone/">Every iPhone</a>: the full model table.</li>
+  </ul>
+
+  <h2>What it costs</h2>
+  <p>Nodal is a free download with a paid unlock: <strong>6.99 USD a month or 16.99 USD once</strong> (App Store, checked 2026-12-08). There is no free tier, and one unlock covers every model and every feature.</p>
+
+  <section class="qa">
+    <h2>Questions people ask</h2>
+    <h3>How much memory does the iPhone 16 Pro have for local AI?</h3>
+    <p>The iPhone 16 Pro has 8 GB of memory. That is enough for every model in Nodal&#x27;s catalog, including the 8 GB tier: Qwen2.5 7B, Gemma 4 E4B, LFM2.5 8B-A1B and Qwen3-VL 4B.</p>
+    <h3>What is the largest local LLM I can run on an iPhone 16 Pro?</h3>
+    <p>In Nodal, the largest downloads are Gemma 4 E4B (6.0 GB with its photo file), LFM2.5 8B-A1B (5.2 GB) and Qwen2.5 7B (4.7 GB). All of them run on the 16 Pro&#x27;s 8 GB.</p>
+    <h3>How fast are local models on the iPhone 16 Pro?</h3>
+    <p>Speed depends on the model and the chat length. Nodal&#x27;s Benchmark screen times each downloaded model on your own phone and shows the wait before the first word and tokens per second.</p>
+    <h3>Why do long chats get slower?</h3>
+    <p>The model re-reads the whole conversation before each reply, so a longer chat takes more memory and time. Starting a new chat, or capping the context in the model&#x27;s settings, speeds it up.</p>
+    <h3>How much does Nodal cost?</h3>
+    <p>Nodal is a free download with a paid unlock: 6.99 USD a month or 16.99 USD once. There is no free tier.</p>
+  </section>
+
+  <section class="related">
+    <h2>Next guides to read</h2>
+    <ul>
+      <li><a href="/local-llm-iphone/">Run a local LLM on your iPhone</a></li>
+      <li><a href="/local-llm-iphone-17-pro/">Local LLMs on iPhone 17 Pro</a></li>
+      <li><a href="/iphone-storage-for-ai-models/">iPhone storage for AI models</a></li>
+      <li><a href="/offline-ai-app/">Offline AI app for iPhone</a></li>
+    </ul>
+  </section>
+
+  <section class="cta">
+    <h2>Every model in the catalog fits your 16 Pro</h2>
+    <p>6.99 USD a month or 16.99 USD once. iPhone, iOS 18 or later.</p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/app/id6807143481">Download on the App Store</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="/">
+        <img class="brand-mark" src="/assets/icon.png" width="48" height="48" alt="">
+        <span class="brand-name">Nodal</span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul class="footer-col">
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/alternatives/">Compare</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="https://apps.apple.com/app/id6807143481">App Store</a></li>
+        </ul>
+        <ul class="footer-col">
+          <li><a href="/support/">Help</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/terms/">Terms</a></li>
+          <li><a href="mailto:hello@usenodal.app">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-legal">&copy; 2026 Nodal. iPhone is a trademark of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>
