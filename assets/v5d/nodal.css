@@ -180,3 +180,14 @@
 }
 
 .setup-host { border-radius: 22%; }
+
+/* Hero: the plain facts under the badge */
+.hero-facts {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--paper-subtle);
+}
