@@ -192,3 +192,23 @@
   color: var(--paper-subtle);
   max-width: 15.5em;
 }
+
+/* The app's Home starfield behind the whole page (stars.js). It sits under every section;
+   the dark ones are see-through so it shows, the light ones cover it. */
+.stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100lvh;
+  z-index: -1;
+  pointer-events: none;
+  display: block;
+}
+.film,
+.film-stage,
+.chapter-cobalt { background: transparent; }
+/* The body is see-through too so the stars (z-index -1) are not painted over; the page's black comes from html. */
+html { background-color: var(--blue); }
+body { background-color: transparent; }
