@@ -1,0 +1,182 @@
+/* Nodal: the parts that differ from the shared site.css (a still phone in the hero instead of the film,
+   and the art for the cards that are Nodal's own). Same tokens, same ink outlines. */
+
+/* ---------- Hero: headline on the left, the phone on the right, on night navy ---------- */
+.film-static {
+  background:
+    radial-gradient(120% 70% at 70% 110%, #0b3a72 0, rgba(11, 58, 114, 0) 60%),
+    var(--blue);
+}
+
+.film-static .film-track { height: auto; }
+
+.film-static .film-stage {
+  position: relative;
+  height: auto;
+  min-height: min(100svh, 940px);
+  contain: none;
+  background: transparent;
+  overflow: hidden;
+}
+
+.film-static .film-stage::after { display: none; }
+
+.film-static .film-copy { z-index: 2; }
+
+.hero-phone {
+  position: absolute;
+  z-index: 1;
+  right: max(48px, calc(50vw - 560px));
+  top: calc(var(--nav-h) + 48px);
+  width: min(30vw, 360px);
+  filter: drop-shadow(0 34px 60px rgba(2, 8, 20, 0.6));
+}
+
+.hero-phone .device-shell { width: 100%; }
+
+.device-screen > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+@media (max-width: 899px) {
+  .film-static .film-stage {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .film-static .film-copy { position: relative; top: auto; padding-top: calc(var(--nav-h) + 24px); }
+  .hero-phone {
+    position: relative;
+    right: auto;
+    top: auto;
+    width: min(72vw, 330px);
+    margin: 40px auto 0;
+    height: min(118vw, 520px);
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+            mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+  }
+}
+
+/* ---------- Features deck: one iPhone with a raw screen in each tab ---------- */
+.scene-shot-phone {
+  height: 100%;
+  max-width: none;
+  display: flex;
+  justify-content: center;
+  border-radius: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 24px 34px rgba(14, 15, 18, 0.45));
+}
+
+.scene-shot-phone .device-shell {
+  height: 100%;
+  width: auto;
+}
+
+/* ---------- Engine card art ---------- */
+.feat-air {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: stretch;
+  justify-content: center;
+  width: 100%;
+  max-width: 320px;
+  margin-inline: auto;
+}
+
+.air-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background-color: var(--paper);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: 0 4px 0 var(--ink);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.air-row .step-switch {
+  width: 64px;
+  border-width: 2px;
+  box-shadow: none;
+  background-color: #30d158;
+}
+
+.air-row .step-knob { border-width: 2px; }
+
+.air-off { color: #6b7280; font-weight: 700; }
+
+.air-bubble {
+  align-self: flex-start;
+  padding: 10px 16px;
+  border-radius: 18px 18px 18px 6px;
+  background-color: var(--vermilion);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  font-weight: 800;
+}
+
+.feat-models {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-content: center;
+  justify-content: center;
+}
+
+.model-chip {
+  padding: 10px 16px;
+  border-radius: 999px;
+  background-color: var(--paper);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: 0 4px 0 var(--ink);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* The lock art without the Mac on the far side. */
+.feat-lock .lock-row { justify-content: center; }
+
+/* ---------- Setup step 2: a model downloading ---------- */
+.step-dl {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(80%, 240px);
+}
+
+.step-dl-name {
+  font-size: 1.3125rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--paper);
+}
+
+.step-dl-bar {
+  position: relative;
+  height: 18px;
+  border-radius: 999px;
+  background-color: rgba(247, 250, 255, 0.25);
+  border: 2px solid var(--ink);
+  overflow: hidden;
+}
+
+.step-dl-bar span {
+  position: absolute;
+  inset: 0 28% 0 0;
+  background-color: var(--vermilion);
+  border-right: 2px solid var(--ink);
+}
+
+.setup-host { border-radius: 22%; }

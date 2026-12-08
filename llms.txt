@@ -1,0 +1,28 @@
+# Nodal
+
+> Nodal is an iPhone app that runs AI models on the phone itself. Chat, ask about photos, make images and music, and hear any text read aloud in a realistic voice, or in your own. Download a model once and it keeps working with the network off. No account. There is no Nodal server.
+
+- App Store: https://apps.apple.com/app/id6807143481 ("Nodal: Private Offline AI Chat", iOS 18 or later)
+- Price: Nodal Monthly 6.99 USD a month, or Nodal Lifetime 16.99 USD once. There is no free tier.
+- App Store privacy label: Data Not Collected.
+- Platform: iPhone only. No Android, Mac, Windows or web version.
+
+## Features
+
+- Chat and writing with open models in several sizes (Qwen and others), or Apple Intelligence on supported iPhones
+- Thinking models that show their reasoning, with thinking on or off
+- Ask about photos and screenshots
+- Make images on the phone with an open diffusion model, including sketch to image
+- Make short music tracks from a description
+- Realistic text to speech, saved as audio
+- Your own voice from one short passage, in English and nine more languages
+- Hands-free voice calls
+- A model hub with Hugging Face search
+
+## Pages
+
+- [Home](https://usenodal.app/)
+- [Help](https://nicky-byte.github.io/nodal-support/)
+- [Privacy](https://nicky-byte.github.io/nodal-support/privacy.html)
+- [Terms](https://nicky-byte.github.io/nodal-support/terms.html)
+- Contact: hello@usenodal.app

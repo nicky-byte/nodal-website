@@ -1,0 +1,5 @@
+# Search engines and AI assistants are welcome to read everything.
+User-agent: *
+Allow: /
+
+Sitemap: https://usenodal.app/sitemap.xml
