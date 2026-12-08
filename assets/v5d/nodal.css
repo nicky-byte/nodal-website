@@ -244,3 +244,13 @@ body { background-color: transparent; }
      short phone left it two thirds wide with empty space below. Only the shortest screens still cap it. */
   .deck-card .deck-stage { width: min(100%, calc(100svh - 210px), 640px); }
 }
+/* Cookie consent bar (consent.js): one line at the bottom, above everything. */
+.consent-bar { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 60;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; max-width: 720px; margin-inline: auto;
+  padding: 12px 14px; border-radius: 18px; background: #f7faff; color: #0e0f12; border: 2px solid #0e0f12;
+  box-shadow: 4px 4px 0 #0e0f12; font-size: 0.875rem; line-height: 1.4; }
+.consent-bar p { margin: 0; flex: 1 1 260px; }
+.consent-bar a { color: inherit; text-decoration: underline; }
+.consent-actions { display: flex; gap: 8px; }
+.consent-actions button { font: inherit; font-weight: 700; padding: 8px 16px; border-radius: 999px; border: 2px solid #0e0f12; cursor: pointer; background: transparent; color: #0e0f12; }
+.consent-actions button[data-c="yes"] { background: #0e0f12; color: #f7faff; }
