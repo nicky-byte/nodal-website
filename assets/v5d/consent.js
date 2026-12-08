@@ -39,7 +39,10 @@
     window.fbq('track', 'PageView');
     document.addEventListener('click', function (ev) {
       var a = ev.target.closest && ev.target.closest('a[href*="apps.apple.com"]');
-      if (a && window.fbq) window.fbq('trackCustom', 'AppStoreClick', { page: location.pathname });
+      if (a && window.fbq) {
+        window.fbq('track', 'InitiateCheckout', { content_name: 'Nodal', currency: 'USD', value: 16.99 });
+        window.fbq('trackCustom', 'AppStoreClick', { page: location.pathname });
+      }
     }, true);
   }
 
