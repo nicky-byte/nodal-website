@@ -228,5 +228,14 @@ body { background-color: transparent; }
 }
 /* On wide screens the photo clip's phone reaches under the caption: keep the words on top and legible. */
 @media (min-width: 960px) {
-  .deck-card .deck-caption { position: relative; z-index: 3; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35); }
+  .deck[data-active="dock"] .deck-card .deck-caption { position: relative; z-index: 3; }
+}
+
+/* The call clip's own frame cuts the phone's top-left edge in a straight line: soften just that edge (a short
+   40 px fade on the silver frame, not across the screen). */
+@media (min-width: 960px) {
+  .deck-card #files-canvas {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 40px);
+    mask-image: linear-gradient(to right, transparent 0, #000 40px);
+  }
 }
