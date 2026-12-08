@@ -2098,6 +2098,14 @@ html[data-device-mode="ipad"] .hero-video {
 
 .film-canvas {
   background: transparent;
+  opacity: 0;
+  transition: opacity 0.35s ease-out;
+}
+
+.film-canvas.is-ready { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .film-canvas { transition: none; }
 }
 
 /* The film sits in front of the headline (its frames are cut out of the blue); taps go through to the buttons. */
@@ -2108,7 +2116,7 @@ html[data-device-mode="ipad"] .hero-video {
 
 @media (max-aspect-ratio: 1/1) {
   /* Before the script draws: the film's first frame, the whole iPhone under the headline (main.js then takes over). */
-  .film-canvas { background: no-repeat url("/assets/v5d/hero-frames/port/f001.webp?v=11"); background-size: 93.2% auto; background-position: 3.4vw calc(34lvh - 26.5vw); }
+  /* (no CSS stand-in frame any more: it sat in a different place from the drawn film and jumped on refresh) */
 }
 
 /* The film shows the phone whole, fitted into the space beside or below the headline (main.js). */

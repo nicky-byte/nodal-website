@@ -504,6 +504,16 @@
     var kind = '';
     var upright = false, topF = 0.34, visF = 1, visW = -1;
     var cur = 0, target = 0, raf = 0, last = 0, drawnKey = '';
+    // Hidden until the frame for where the page actually is has been drawn in its final place, then
+    // faded in. On a refresh it used to show a CSS stand-in first and then jump to the real one.
+    var shown = false, shownAt = 0;
+    function reveal() {
+      if (shown) return;
+      shown = true;
+      shownAt = window.performance ? performance.now() : 0;
+      canvas.classList.add('is-ready');
+    }
+    setTimeout(reveal, 2500);   // never stay hidden on a very slow connection
 
     function still() { return !!(reduceMotion && reduceMotion.matches); }
 
@@ -644,7 +654,9 @@
         paint(a, 1, i0, fq);
         if (blend) paint(b, blend, Math.min(i0 + 1, FILM_FRAMES - 1), fq);
         softenEdges(box(i0, fq));
+        reveal();
       } else {
+        if (!shown) return;   // the right frame is still loading: draw nothing rather than a wrong one
         var idx = nearest(set, Math.round(f));
         if (idx < 0) return;
         key = kind + idx + ':n';
@@ -662,8 +674,10 @@
     function load(k) {
       if (sets[k]) return;
       var set = sets[k] = { imgs: new Array(FILM_FRAMES) };
-      var seen = {}, order = [0, FILM_FRAMES - 1];
-      seen[0] = seen[FILM_FRAMES - 1] = 1;
+      var here = Math.max(0, Math.min(FILM_FRAMES - 1, Math.floor(clamp01(progress()) * (FILM_FRAMES - 1))));
+      var seen = {}, order = [here];
+      seen[here] = 1;
+      [0, FILM_FRAMES - 1].forEach(function (i) { if (!seen[i]) { seen[i] = 1; order.push(i); } });
       [16, 8, 4, 2, 1].forEach(function (step) {
         for (var i = 0; i < FILM_FRAMES; i += step) if (!seen[i]) { seen[i] = 1; order.push(i); }
       });
@@ -763,6 +777,10 @@
     function sync() {
       if (still()) { cur = target = 1; draw(1); return; }
       target = progress();
+      // Before the film is on screen (a refresh restoring the scroll) go straight there, no glide.
+      // The browser can also restore the scroll just after the first frame is up: snap that too.
+      var fresh = shown && window.performance && performance.now() - shownAt < 700 && Math.abs(target - cur) > 0.05;
+      if (!shown || fresh) { cur = target; drawnKey = ''; draw(cur); fadeCopy(cur); }
       if (!raf) raf = window.requestAnimationFrame(tick);
     }
 
