@@ -1,6 +1,6 @@
 /* Ads measurement for usenodal.app.
    1. UK, EU and everywhere else: a one-line consent bar. Nothing from Meta loads until the visitor taps Accept.
-      United States (by the browser's time zone): the Pixel loads by default with a notice and an Opt out button,
+      United States, Australia and New Zealand (by the browser's time zone): the Pixel loads by default with a notice and an Opt out button,
       and never loads when the browser sends Global Privacy Control.
    2. After Accept: the Meta Pixel (PageView, and AppStoreClick when an App Store button is tapped).
    3. Always (no cookies, no third party): visitors who arrive from a Meta ad get Apple's campaign code on the
@@ -55,7 +55,7 @@
 
   var tz = '';
   try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-  var US = /^(America\/(New_York|Detroit|Kentucky\/.+|Indiana\/.+|Chicago|Menominee|North_Dakota\/.+|Denver|Boise|Phoenix|Los_Angeles|Anchorage|Juneau|Sitka|Metlakatla|Yakutat|Nome|Adak)|Pacific\/Honolulu|US\/.+)$/.test(tz);
+  var US = /^(America\/(New_York|Detroit|Kentucky\/.+|Indiana\/.+|Chicago|Menominee|North_Dakota\/.+|Denver|Boise|Phoenix|Los_Angeles|Anchorage|Juneau|Sitka|Metlakatla|Yakutat|Nome|Adak)|Pacific\/Honolulu|US\/.+|Australia\/.+|Pacific\/(Auckland|Chatham)|NZ.*)$/.test(tz);   // US, Australia, New Zealand
   var gpc = navigator.globalPrivacyControl === true;
   if (US && gpc) return;              // Global Privacy Control counts as an opt-out
   if (US) loadPixel();                // US: on by default, with a notice and an opt-out below
