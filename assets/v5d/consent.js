@@ -1,5 +1,7 @@
 /* Ads measurement for usenodal.app.
-   1. A one-line consent bar. Nothing from Meta loads until the visitor taps Accept.
+   1. UK, EU and everywhere else: a one-line consent bar. Nothing from Meta loads until the visitor taps Accept.
+      United States (by the browser's time zone): the Pixel loads by default with a notice and an Opt out button,
+      and never loads when the browser sends Global Privacy Control.
    2. After Accept: the Meta Pixel (PageView, and AppStoreClick when an App Store button is tapped).
    3. Always (no cookies, no third party): visitors who arrive from a Meta ad get Apple's campaign code on the
       App Store links, so App Store Connect can count the downloads and sales that came from Meta. */
@@ -51,18 +53,35 @@
   if (choice === 'yes') { loadPixel(); return; }
   if (choice === 'no' || !PIXEL_ID) return;
 
+  var tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  var US = /^(America\/(New_York|Detroit|Kentucky\/.+|Indiana\/.+|Chicago|Menominee|North_Dakota\/.+|Denver|Boise|Phoenix|Los_Angeles|Anchorage|Juneau|Sitka|Metlakatla|Yakutat|Nome|Adak)|Pacific\/Honolulu|US\/.+)$/.test(tz);
+  var gpc = navigator.globalPrivacyControl === true;
+  if (US && gpc) return;              // Global Privacy Control counts as an opt-out
+  if (US) loadPixel();                // US: on by default, with a notice and an opt-out below
+
+  function save(c) { try { localStorage.setItem(KEY, c); } catch (e) {} }
+  function optOut() {
+    save('no');
+    if (window.fbq) window.fbq('consent', 'revoke');
+    document.cookie = '_fbp=; Max-Age=0; path=/; domain=' + location.hostname.replace(/^www\./, '');
+    document.cookie = '_fbp=; Max-Age=0; path=/';
+  }
+
   var bar = document.createElement('div');
   bar.className = 'consent-bar';
   bar.setAttribute('role', 'region');
   bar.setAttribute('aria-label', 'Cookies');
-  bar.innerHTML = '<p>We use a Meta cookie to see which ads bring visitors. The app itself collects nothing. <a href="/privacy/#website">More</a></p>' +
-    '<div class="consent-actions"><button type="button" data-c="no">Decline</button><button type="button" data-c="yes">Accept</button></div>';
+  bar.innerHTML = US
+    ? '<p>We use a Meta cookie to see which ads bring visitors. The app itself collects nothing. <a href="/privacy/#website">More</a></p>' +
+      '<div class="consent-actions"><button type="button" data-c="no">Opt out</button><button type="button" data-c="yes">OK</button></div>'
+    : '<p>We use a Meta cookie to see which ads bring visitors. The app itself collects nothing. <a href="/privacy/#website">More</a></p>' +
+      '<div class="consent-actions"><button type="button" data-c="no">Decline</button><button type="button" data-c="yes">Accept</button></div>';
   bar.addEventListener('click', function (ev) {
     var c = ev.target.getAttribute && ev.target.getAttribute('data-c');
     if (!c) return;
-    try { localStorage.setItem(KEY, c); } catch (e) {}
     bar.remove();
-    if (c === 'yes') loadPixel();
+    if (c === 'yes') { save('yes'); loadPixel(); } else if (US) optOut(); else save('no');
   });
   document.body.appendChild(bar);
 })();
