@@ -56,3 +56,28 @@
 - [Private ChatGPT Alternative That Runs on iPhone](https://usenodal.app/private-chatgpt-alternative/)
 - [Voice Cloning on iPhone: Clone Your Voice Offline](https://usenodal.app/voice-cloning-iphone/)
 - [Voice Cloning With No Subscription, On Your iPhone](https://usenodal.app/voice-cloning-no-subscription/)
+
+## New guides (2026-12-15)
+
+- https://usenodal.app/offline-ai-assistant/ : Offline AI Assistant for iPhone: What It Can Do
+- https://usenodal.app/apple-intelligence-alternative/ : Apple Intelligence Alternatives for iPhone
+- https://usenodal.app/local-llm-iphone-15-pro/ : Local LLM on iPhone 15 Pro: Which Models Fit
+- https://usenodal.app/local-llm-iphone-16/ : Local LLM on iPhone 16 and 16 Plus: What Fits
+- https://usenodal.app/ai-app-no-data-collection/ : AI App With No Data Collection: How to Check
+- https://usenodal.app/sketch-to-image/ : Sketch to Image on iPhone: Draw It, Then Generate
+- https://usenodal.app/run-gemma-on-iphone/ : Run Gemma on iPhone: Gemma 3 and Gemma 4 Sizes
+- https://usenodal.app/run-qwen-on-iphone/ : Run Qwen on iPhone: Which Qwen Model to Download
+- https://usenodal.app/does-chatgpt-work-offline/ : Does ChatGPT Work Offline? What to Use Instead
+- https://usenodal.app/alternatives/loci/ : Loci Alternative for iPhone: Nodal vs Loci
+- https://usenodal.app/alternatives/lekh-ai/ : Lekh AI Alternative for iPhone: Nodal vs Lekh AI
+- https://usenodal.app/alternatives/offlinegpt/ : OfflineGPT Alternative for iPhone: Nodal vs OfflineGPT
+- https://usenodal.app/alternatives/layla/ : Layla Alternative for iPhone: Nodal vs Layla
+- https://usenodal.app/alternatives/ensu/ : Ensu Alternative for iPhone: Nodal vs Ensu by Ente
+
+## Other languages
+
+- Deutsch: https://usenodal.app/de/
+- Español: https://usenodal.app/es/
+- Português (Brasil): https://usenodal.app/pt-br/
+- 日本語: https://usenodal.app/ja/
+- Français: https://usenodal.app/fr/

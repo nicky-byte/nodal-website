@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="es" data-type="software" data-device-mode="all">
+<head>
+  <meta charset="utf-8">
+<meta name="msvalidate.01" content="F8B75D2129BAF99D7080BF120A4E17CD">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="only light">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>Nodal: IA privada sin internet para iPhone, sin cuenta</title>
+  <meta name="description" content="IA que funciona en tu iPhone: chatea, pregunta sobre fotos, crea imágenes y música y escucha textos en voz alta. Funciona sin conexión y sin cuenta.">
+  <link rel="canonical" href="https://usenodal.app/es/">
+  <link rel="alternate" hreflang="en" href="https://usenodal.app/">
+  <link rel="alternate" hreflang="de" href="https://usenodal.app/de/">
+  <link rel="alternate" hreflang="es" href="https://usenodal.app/es/">
+  <link rel="alternate" hreflang="pt-BR" href="https://usenodal.app/pt-br/">
+  <link rel="alternate" hreflang="ja" href="https://usenodal.app/ja/">
+  <link rel="alternate" hreflang="fr" href="https://usenodal.app/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://usenodal.app/">
+  <meta name="theme-color" content="#050608">
+  <meta name="apple-itunes-app" content="app-id=6807143481">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nodal: Private Offline AI Chat">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://usenodal.app/es/">
+  <meta property="og:title" content="Nodal: IA privada sin internet para iPhone, sin cuenta">
+  <meta property="og:description" content="IA que funciona en tu iPhone: chatea, pregunta sobre fotos, crea imágenes y música y escucha textos en voz alta. Funciona sin conexión y sin cuenta.">
+  <meta property="og:image" content="https://usenodal.app/assets/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://usenodal.app/assets/media/og.jpg">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=3">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=3">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <script>
+    /* A refresh starts at the top: coming back mid-film showed the iPhone zoomed in under the headline. */
+    try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+    if (!location.hash) window.scrollTo(0, 0);
+  </script>
+  <script>
+    (function () {
+      function isDuoBox(w, h) {
+        var lo = Math.min(w, h), hi = Math.max(w, h);
+        if (hi <= 0) return false;
+        if ((lo === 466 && hi === 678) || (lo === 344 && hi === 678) || (lo === 669 && hi === 951)) return true;
+        var r = lo / hi;
+        if (lo <= 414 && hi <= 736 && Math.abs(r - 0.5625) < 0.014) return false;
+        return r >= 0.62 || (r >= 0.495 && r <= 0.545);
+      }
+      try {
+        var root = document.documentElement;
+        if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          root.classList.add('motion');
+        }
+        var q = new URLSearchParams(window.location.search).get('device');
+        if (q === 'iphone' || q === 'duo' || q === 'ipad' || q === 'all') {
+          root.setAttribute('data-device-mode', q);
+          root.setAttribute('data-device-forced', '1');
+          return;
+        }
+        var ua = navigator.userAgent || '';
+        var mtp = navigator.maxTouchPoints || 0;
+        var dpr = window.devicePixelRatio || 1;
+        var sw = (window.screen && window.screen.width) || 0;
+        var sh = (window.screen && window.screen.height) || 0;
+        var sHi = Math.max(sw, sh);
+        var vw = window.innerWidth || sw || 390;
+        var vh = window.innerHeight || sh || 844;
+        if (/\biPad\b/i.test(ua)) {
+          root.setAttribute('data-device-mode', 'ipad');
+          return;
+        }
+        if (/\bMacintosh\b/i.test(ua) && mtp > 1) {
+          if (sHi > 0 && sHi <= 980 && (dpr >= 2.8 || isDuoBox(sw, sh))) {
+            root.setAttribute('data-device-mode', 'duo');
+          } else {
+            root.setAttribute('data-device-mode', 'ipad');
+          }
+          return;
+        }
+        var coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+        var isPhone = /\b(iPhone|iPod)\b/i.test(ua) || (coarse && mtp > 1 && Math.min(vw, vh) < 740);
+        if (isPhone) {
+          var duo = sHi > 0 && sHi <= 1000 ? isDuoBox(sw, sh) : isDuoBox(vw, vh);
+          root.setAttribute('data-device-mode', duo ? 'duo' : 'iphone');
+          return;
+        }
+        root.setAttribute('data-device-mode', vw < 960 ? 'iphone' : 'all');
+      } catch (e) {
+        document.documentElement.setAttribute('data-device-mode', 'all');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/v5d/site.css?v=4">
+  <link rel="stylesheet" href="/assets/v5d/nodal.css?v=15">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://usenodal.app/#org",
+        "name": "Nodal",
+        "url": "https://usenodal.app/",
+        "logo": "https://usenodal.app/assets/logo-512.png",
+        "email": "hello@usenodal.app",
+        "sameAs": [
+          "https://apps.apple.com/app/id6807143481"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://usenodal.app/#site",
+        "name": "Nodal",
+        "url": "https://usenodal.app/",
+        "publisher": {
+          "@id": "https://usenodal.app/#org"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://usenodal.app/es/#page",
+        "name": "Nodal: IA privada sin internet para iPhone, sin cuenta",
+        "description": "IA que funciona en tu iPhone: chatea, pregunta sobre fotos, crea imágenes y música y escucha textos en voz alta. Funciona sin conexión y sin cuenta.",
+        "url": "https://usenodal.app/es/",
+        "inLanguage": "es",
+        "isPartOf": {
+          "@id": "https://usenodal.app/#site"
+        },
+        "about": {
+          "@id": "https://usenodal.app/#app"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Nodal",
+            "item": "https://usenodal.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Nodal en español",
+            "item": "https://usenodal.app/es/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "SoftwareApplication",
+          "MobileApplication"
+        ],
+        "@id": "https://usenodal.app/#app",
+        "name": "Nodal: Private Offline AI Chat",
+        "url": "https://usenodal.app/",
+        "sameAs": "https://apps.apple.com/app/id6807143481",
+        "downloadUrl": "https://apps.apple.com/app/id6807143481",
+        "operatingSystem": "iOS 18 or later",
+        "applicationCategory": "ProductivityApplication",
+        "description": "Nodal ejecuta modelos de IA reales en tu iPhone. Chatea, pregunta sobre fotos, crea imágenes y música, y escucha cualquier texto con una voz realista, también con la tuya. Descarga un modelo una vez y seguirá funcionando sin conexión. Sin cuenta.",
+        "image": "https://usenodal.app/assets/media/og.jpg",
+        "featureList": [
+          "Chat y escritura con modelos abiertos de varios tamaños, o con Apple Intelligence en los iPhone compatibles",
+          "Modelos que razonan y muestran su razonamiento, que puedes activar o desactivar",
+          "Preguntas sobre fotos y capturas de pantalla",
+          "Creación de imágenes en el iPhone con un modelo de difusión abierto",
+          "Melodías cortas a partir de una descripción",
+          "Texto a voz realista, que se puede guardar como audio",
+          "Tu propia voz a partir de un fragmento corto, en inglés y otros nueve idiomas",
+          "Llamadas de voz con manos libres",
+          "Catálogo de modelos con búsqueda en Hugging Face",
+          "Funciona sin conexión y sin cuenta"
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Nodal Monthly",
+            "price": "6.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://apps.apple.com/app/id6807143481"
+          },
+          {
+            "@type": "Offer",
+            "name": "Nodal Lifetime",
+            "price": "16.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://apps.apple.com/app/id6807143481"
+          }
+        ],
+        "publisher": {
+          "@id": "https://usenodal.app/#org"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <canvas class="stars" id="stars" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="top-nav" id="header">
+    <div class="top-nav-pill">
+      <a class="brand" href="#film" aria-label="Nodal, volver arriba">
+        <img class="brand-mark" src="/assets/icon.png" width="28" height="28" alt="">
+        <span class="brand-name">Nodal</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navegación principal">
+        <a href="#controls">Funciones</a>
+        <a href="#engine">Privacidad</a>
+        <a href="#setup">Cómo empezar</a>
+        <a href="/es/precios/">Precios</a>
+      </nav>
+
+      <a class="nav-download" href="https://apps.apple.com/app/id6807143481">Descargar</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. HERO BAND: headline and the phone, then the moments on the same navy -->
+    <section class="film" id="film">
+      <div class="film-track" id="film-track">
+        <div class="film-stage">
+          <div class="film-copy" id="film-copy-block">
+            <h1 class="hero-title film-title"><span class="film-kicker">IA privada para iPhone</span><span class="film-title-main">Tu IA ya funciona en modo avión</span></h1>
+            <h2 class="film-sub">Chatea, mira, dibuja, crea música y habla, todo en tu iPhone</h2>
+            <div class="get-stack film-badge">
+              <a class="app-store-badge" href="https://apps.apple.com/app/id6807143481"><img src="/assets/app-store-badge-black.svg" width="168" height="56" alt="Descargar en el App Store"></a>
+            </div>
+          </div>
+          <div class="film-media" role="img" aria-label="Nodal en un iPhone: la pantalla de inicio, una pregunta escrita con el teclado y la respuesta apareciendo, todo en el propio teléfono.">
+            <canvas class="film-canvas" id="film-canvas" aria-hidden="true"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-moments" id="moments">
+        <h2 class="section-title moments-title">
+          ¿Sin cobertura, sin wifi, sin cuenta?
+          <span class="stamp-gone">Sin problema</span>
+        </h2>
+        <ul class="moments-grid" aria-label="Momentos">
+          <li class="moment-card moment-vermilion has-photo">
+            <img class="moment-photo" src="/assets/v5d/moments/m1-cafe.webp?v=6" width="600" height="750" alt="Un iPhone en la mesa de una cafetería por la tarde, con Nodal respondiendo una pregunta" loading="lazy" decoding="async">
+            <div class="moment-body">
+              <span class="moment-prompt">¿Necesitas una respuesta rápida?</span>
+              <span class="moment-answer">Pregúntale a tu iPhone, sin cuenta.</span>
+            </div>
+          </li>
+          <li class="moment-card moment-paper has-photo">
+            <img class="moment-photo" src="/assets/v5d/moments/m2-couch.webp?v=6" width="600" height="750" alt="Un iPhone en el sofá, con Nodal mostrando una imagen que ha dibujado" loading="lazy" decoding="async">
+            <div class="moment-body">
+              <span class="moment-prompt">¿Quieres ver una idea en imagen?</span>
+              <span class="moment-answer">Descríbela y Nodal la dibuja.</span>
+            </div>
+          </li>
+          <li class="moment-card moment-deep has-photo">
+            <img class="moment-photo" src="/assets/v5d/moments/m3-bed.webp?v=6" width="600" height="750" alt="Un iPhone en la cama junto a una lámpara, con Nodal creando una melodía lo-fi de piano" loading="lazy" decoding="async">
+            <div class="moment-body">
+              <span class="moment-prompt">¿Te hace falta una sintonía?</span>
+              <span class="moment-answer">Escribe un ambiente y obtén una melodía de 10 segundos.</span>
+            </div>
+          </li>
+          <li class="moment-card moment-ink has-photo">
+            <img class="moment-photo" src="/assets/v5d/moments/m4-street.webp?v=6" width="600" height="750" alt="Un iPhone en la puerta de embarque de un aeropuerto por la tarde, con Nodal abierto y listo" loading="lazy" decoding="async">
+            <div class="moment-body">
+              <span class="moment-prompt">¿No hay wifi en el avión?</span>
+              <span class="moment-answer">Nodal sigue funcionando en modo avión.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2. WHAT IT DOES: tabs with the phone, then the privacy cards on the same paper -->
+    <section class="chapter chapter-paper chapter-how" id="controls">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-title">Una app de IA completa, dentro del propio iPhone</h2>
+          <p class="section-lead">Nodal ejecuta modelos de IA reales en tu iPhone. Descarga un modelo una vez y seguirá respondiendo aunque no tengas internet.</p>
+        </div>
+
+        <div class="deck-pin" id="deck-pin">
+          <div class="deck" id="deck" data-active="dock">
+            <div class="deck-bar">
+              <div class="deck-list" role="tablist" aria-label="Qué hace Nodal">
+                <button type="button" class="deck-item is-active" role="tab" id="deck-tab-dock" aria-selected="true" aria-controls="deck-scene-dock" data-deck="dock" data-caption="Adjunta una imagen y pregunta sobre ella. Lee un menú, un recibo o una pizarra, describe una foto o saca el texto de una captura de pantalla.">Pregunta sobre una foto</button>
+                <button type="button" class="deck-item" role="tab" id="deck-tab-menu" aria-selected="false" aria-controls="deck-scene-menu" data-deck="menu" data-caption="Escucha cualquier respuesta con una voz natural, o pega tu propio texto en Hablar y guárdalo como archivo de audio. Elige una voz y ajusta la velocidad." tabindex="-1">Escúchalo en voz alta</button>
+                <button type="button" class="deck-item" role="tab" id="deck-tab-keys" aria-selected="false" aria-controls="deck-scene-keys" data-deck="keys" data-caption="Inicia una llamada y habla sin usar las manos. Escucha, responde y te contesta en voz alta." tabindex="-1">Habla con manos libres</button>
+              </div>
+            </div>
+
+            <div class="deck-card">
+              <p class="deck-caption" id="deck-caption" aria-live="polite">Adjunta una imagen y pregunta sobre ella. Lee un menú, un recibo o una pizarra, describe una foto o saca el texto de una captura de pantalla.</p>
+
+              <div class="deck-stage" data-ui>
+                <div class="deck-scene is-active" id="deck-scene-dock" role="tabpanel" aria-labelledby="deck-tab-dock" data-scene="dock">
+                  <canvas class="files-video photo-video" id="photo-canvas" width="1300" height="975" style="background-image:url(/assets/v5d/photo-frames/f001.webp?v=2)" role="img" aria-label="Nodal responde a «¿Qué hay en esta foto?» sobre una imagen de cabañas junto a un lago."></canvas>
+                </div>
+
+                <div class="deck-scene" id="deck-scene-menu" role="tabpanel" aria-labelledby="deck-tab-menu" data-scene="menu" hidden>
+                  <div class="scene-shot scene-shot-phone">
+                    <div class="device-shell" data-hw="iphone">
+                      <div class="device-screen"><img src="/assets/media/speak.webp?v=3" width="1206" height="2622" alt="La pantalla Hablar de Nodal leyendo un texto en voz alta" loading="lazy"></div>
+                      <img class="device-bezel" src="/assets/v5d/bezel-iphone18pro-silver.webp" width="728" height="1500" alt="" decoding="async">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="deck-scene" id="deck-scene-keys" role="tabpanel" aria-labelledby="deck-tab-keys" data-scene="keys" hidden>
+                  <canvas class="files-video" id="files-canvas" width="1300" height="1300" style="background-image:url(/assets/v5d/call-frames/f001.webp?v=2)" role="img" aria-label="Una llamada de voz con manos libres en Nodal: la respuesta en pantalla, con Altavoz, Silenciar y Colgar."></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ENGINE: three big cards, then three smaller cards -->
+        <div class="engine-block" id="engine">
+          <div class="section-intro">
+            <h2 class="section-title">IA, sin la nube</h2>
+            <p class="section-lead">No necesitas saber cómo funciona por dentro. Esto es lo que notarás.</p>
+          </div>
+
+          <ul class="engine-grid">
+            <li class="engine-card engine-blue">
+              <div class="engine-copy">
+                <h3 class="engine-title">Funciona sin conexión</h3>
+                <p class="engine-body">Descarga un modelo una vez y Nodal sigue funcionando en el avión, en el metro o en cualquier sitio sin cobertura.</p>
+              </div>
+              <div class="engine-art feat-air" aria-hidden="true">
+                <div class="air-row"><span class="air-label">Modo avión</span><span class="step-switch is-on"><span class="step-knob"></span></span></div>
+                <div class="air-row"><span class="air-label">Wi-Fi</span><span class="air-off">No</span></div>
+                <div class="air-bubble">Sigue respondiendo.</div>
+              </div>
+            </li>
+
+            <li class="engine-card engine-vermilion">
+              <div class="engine-copy">
+                <h3 class="engine-title">Elige tu modelo</h3>
+                <p class="engine-body">Modelos abiertos de varios tamaños, desde los pequeños que responden al instante hasta los grandes que dan las mejores respuestas en los iPhone más nuevos. También puedes usar Apple Intelligence en los iPhone compatibles. Y encontrar más en Hugging Face.</p>
+              </div>
+              <div class="engine-art feat-models" aria-hidden="true">
+                <span class="model-chip">Qwen3 4B</span>
+                <span class="model-chip">Qwen2.5 1.5B</span>
+                <span class="model-chip">Qwen3-VL 2B</span>
+                <span class="model-chip">Apple Intelligence</span>
+                <span class="model-chip">Hugging Face</span>
+              </div>
+            </li>
+
+            <li class="engine-card engine-ink">
+              <div class="engine-copy">
+                <h3 class="engine-title">Privada por defecto</h3>
+                <p class="engine-body">Tus chats, fotos y voz se quedan en tu iPhone. No hay servidor de Nodal ni cuenta. Etiqueta de privacidad del App Store: Data Not Collected, es decir, no se recopilan datos.</p>
+              </div>
+              <div class="engine-art feat-lock" aria-hidden="true">
+                <div class="lock-row">
+                  <span class="lock-device lock-phone"></span>
+                  <span class="lock-line"></span>
+                  <svg class="lock-icon" viewBox="0 0 64 72" width="64" height="72"><rect x="6" y="30" width="52" height="38" rx="9" fill="#f7faff" stroke="#0e0f12" stroke-width="3"/><path d="M18 31V22a14 14 0 0 1 28 0v9" fill="none" stroke="#f7faff" stroke-width="7" stroke-linecap="round"/><circle cx="32" cy="46" r="5" fill="#0e0f12"/><rect x="30" y="48" width="4" height="10" rx="2" fill="#0e0f12"/></svg>
+                </div>
+                <span class="lock-label">Se queda en tu iPhone</span>
+              </div>
+            </li>
+          </ul>
+
+          <ul class="mini-grid">
+            <li class="mini-card">
+              <div class="mini-head">
+                <h3 class="mini-title">Crea imágenes.</h3>
+                <span class="mini-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg></span>
+              </div>
+              <p class="mini-body">Describe una imagen y Nodal la dibuja en el iPhone. Convierte un boceto en una imagen y guárdalo todo en tu galería o en Fotos.</p>
+            </li>
+
+            <li class="mini-card">
+              <div class="mini-head">
+                <h3 class="mini-title">Crea música.</h3>
+                <span class="mini-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+              </div>
+              <p class="mini-body">Describe un ambiente o un estilo y Nodal crea una melodía corta que puedes reproducir, guardar o compartir.</p>
+            </li>
+
+            <li class="mini-card">
+              <div class="mini-head">
+                <h3 class="mini-title">Tu propia voz.</h3>
+                <span class="mini-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
+              </div>
+              <p class="mini-body">Lee en voz alta un fragmento corto y Nodal aprende tu voz. Después puede leerlo todo como si fueras tú, en inglés y en otros nueve idiomas.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SETUP + CLOSING: one card on navy -->
+    <section class="chapter chapter-cobalt chapter-finish" id="setup">
+      <div class="container">
+        <div class="finish-card">
+          <div class="setup-grid">
+            <div class="setup-main">
+              <h2 class="section-title setup-heading">
+                <span class="text-cobalt">Ninguna cuenta,</span>
+                <span class="stamp-pin">una descarga,</span>
+                tres pasos rápidos
+              </h2>
+              <p class="section-lead">Configura Nodal una vez en tres pasos. A partir de ahí funciona donde estés, con cobertura o sin ella.</p>
+
+              <ol class="setup-steps">
+                <li class="setup-step">
+                  <div class="setup-step-head">
+                    <span class="setup-num">1</span>
+                    <h3 class="setup-title">Consigue Nodal</h3>
+                  </div>
+                  <p class="setup-body">Descárgala del App Store. Funciona en iPhone con iOS 18 o posterior.</p>
+                  <a class="btn btn-paper-outline btn-sm setup-action" href="https://apps.apple.com/app/id6807143481">Abrir el App Store</a>
+                  <div class="setup-art setup-art-host" aria-hidden="true">
+                    <img class="setup-host" src="/assets/logo-512.png" width="360" height="360" alt="" loading="lazy" decoding="async">
+                  </div>
+                </li>
+                <li class="setup-step">
+                  <div class="setup-step-head">
+                    <span class="setup-num">2</span>
+                    <h3 class="setup-title">Elige un modelo</h3>
+                  </div>
+                  <p class="setup-body">Escoge un tamaño adecuado para tu iPhone y descárgalo una vez. Nodal te sugiere uno.</p>
+                  <div class="setup-art setup-art-code" aria-hidden="true">
+                    <div class="step-dl">
+                      <span class="step-dl-name">Qwen3 4B</span>
+                      <span class="step-dl-bar"><span></span></span>
+                    </div>
+                  </div>
+                </li>
+                <li class="setup-step">
+                  <div class="setup-step-head">
+                    <span class="setup-num">3</span>
+                    <h3 class="setup-title">Tu IA, en el bolsillo</h3>
+                  </div>
+                  <p class="setup-body">Pregunta lo que quieras, donde quieras. Sigue funcionando con el wifi y los datos móviles desactivados.</p>
+                  <div class="setup-art setup-art-link" aria-hidden="true">
+                    <div class="step-switch-wrap">
+                      <span class="step-switch"><span class="step-knob"></span></span>
+                      <span class="step-switch-label">Modo avión</span>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="closing-panel" aria-labelledby="closing-title">
+            <img class="closing-app-icon" src="/assets/logo-512.png" width="72" height="72" alt="Icono de la app Nodal" loading="lazy" decoding="async">
+            <h2 class="closing-title" id="closing-title">Tu IA va contigo a todas partes</h2>
+            <p class="closing-sub">Chatea, mira, dibuja, crea música y habla en tu iPhone, con conexión o sin ella.</p>
+            <div class="closing-actions">
+              <div class="get-stack">
+                <a class="app-store-badge" href="https://apps.apple.com/app/id6807143481"><img src="/assets/app-store-badge-black.svg" width="168" height="56" alt="Descargar en el App Store" loading="lazy"></a>
+              </div>
+            </div>
+            <p class="closing-links">Nodal Monthly cuesta 6,99&nbsp;USD al mes, y Nodal Lifetime 16,99&nbsp;USD en un solo pago. Más información: <a href="/es/ia-sin-internet-iphone/">IA sin internet en iPhone</a>, <a href="/es/alternativa-privada-chatgpt/">alternativa privada a ChatGPT</a>, <a href="/es/llm-local-iphone/">LLM local en iPhone</a> y <a href="/es/precios/">precios</a>. ¿Tienes dudas? Consulta las <a href="/support/">páginas de ayuda</a> (en inglés) o escribe a <a href="mailto:hello@usenodal.app">hello@usenodal.app</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a class="brand footer-brand" href="#film" aria-label="Nodal, volver arriba">
+          <img class="brand-mark" src="/assets/icon.png" width="48" height="48" alt="">
+          <span class="brand-name">Nodal</span>
+        </a>
+
+        <nav class="footer-nav" aria-label="Pie de página">
+          <ul class="footer-col">
+            <li><a href="#controls">Funciones</a></li>
+            <li><a href="#engine">Privacidad</a></li>
+            <li><a href="#setup">Cómo empezar</a></li>
+            <li><a href="https://apps.apple.com/app/id6807143481">App Store</a></li>
+          </ul>
+          <ul class="footer-col">
+            <li><a href="/es/ia-sin-internet-iphone/">IA sin internet en iPhone</a></li>
+            <li><a href="/es/alternativa-privada-chatgpt/">Alternativa privada a ChatGPT</a></li>
+            <li><a href="/es/llm-local-iphone/">LLM local en iPhone</a></li>
+            <li><a href="/es/precios/">Precios</a></li>
+          </ul>
+          <ul class="footer-col">
+            <li><a href="/support/">Ayuda (en inglés)</a></li>
+            <li><a href="/privacy/">Privacidad (en inglés)</a></li>
+            <li><a href="/terms/">Condiciones (en inglés)</a></li>
+            <li><a href="mailto:hello@usenodal.app">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <p class="footer-legal">También nuestra: <a href="https://usetraversal.app/">Traversal, escritorio remoto para tu Mac en iPhone y iPad</a>.</p>
+      <p class="footer-legal">También en: <a href="/" hreflang="en" lang="en">English</a> &middot; <a href="/de/" hreflang="de" lang="de">Deutsch</a> &middot; <a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a> &middot; <a href="/ja/" hreflang="ja" lang="ja">日本語</a> &middot; <a href="/fr/" hreflang="fr" lang="fr">Français</a></p>
+      <p class="footer-legal">&copy; 2026 Nodal. iPhone es una marca comercial de Apple Inc.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/v5d/main.js?v=7" defer></script>
+  <script src="/assets/v5d/stars.js?v=1" defer></script>
+<script src="/assets/v5d/consent.js?v=5" defer></script>
+</body>
+</html>

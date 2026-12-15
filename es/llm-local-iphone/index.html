@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LLM local en iPhone: modelos, memoria y almacenamiento</title>
+<meta name="description" content="Qué LLM locales funcionan en cada iPhone, cuánta memoria y espacio necesitan y cómo medir su velocidad en tu teléfono. Tamaños del catálogo de una app real.">
+<link rel="canonical" href="https://usenodal.app/es/llm-local-iphone/">
+<link rel="alternate" hreflang="en" href="https://usenodal.app/local-llm-iphone/">
+<link rel="alternate" hreflang="de" href="https://usenodal.app/de/lokales-llm-iphone/">
+<link rel="alternate" hreflang="es" href="https://usenodal.app/es/llm-local-iphone/">
+<link rel="alternate" hreflang="pt-BR" href="https://usenodal.app/pt-br/llm-local-iphone/">
+<link rel="alternate" hreflang="ja" href="https://usenodal.app/ja/local-llm-iphone/">
+<link rel="alternate" hreflang="fr" href="https://usenodal.app/fr/llm-local-iphone/">
+<link rel="alternate" hreflang="x-default" href="https://usenodal.app/local-llm-iphone/">
+<meta name="theme-color" content="#050608">
+<meta name="color-scheme" content="only light">
+<meta name="apple-itunes-app" content="app-id=6807143481">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nodal: Private Offline AI Chat">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="LLM local en iPhone: modelos, memoria y almacenamiento">
+<meta property="og:description" content="Qué LLM locales funcionan en cada iPhone, cuánta memoria y espacio necesitan y cómo medir su velocidad en tu propio teléfono.">
+<meta property="og:url" content="https://usenodal.app/es/llm-local-iphone/">
+<meta property="og:image" content="https://usenodal.app/assets/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://usenodal.app/assets/media/og.jpg">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=3">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/v5d/site.css?v=4">
+<link rel="stylesheet" href="/assets/v5d/article.css?v=2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Nodal",
+          "item": "https://usenodal.app/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "LLM local en iPhone",
+          "item": "https://usenodal.app/es/llm-local-iphone/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "LLM local en iPhone: modelos, memoria y almacenamiento",
+      "description": "Qué LLM locales funcionan en cada iPhone, cuánta memoria y espacio necesitan y cómo medir su velocidad en tu propio teléfono.",
+      "inLanguage": "es",
+      "image": "https://usenodal.app/assets/media/og.jpg",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "mainEntityOfPage": "https://usenodal.app/es/llm-local-iphone/",
+      "author": {
+        "@type": "Organization",
+        "name": "Nodal",
+        "url": "https://usenodal.app/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Nodal",
+        "url": "https://usenodal.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://usenodal.app/assets/logo-512.png"
+        }
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Nodal: Private Offline AI Chat",
+      "alternateName": "Nodal",
+      "operatingSystem": "iOS 18.0 or later",
+      "applicationCategory": "ProductivityApplication",
+      "url": "https://usenodal.app/",
+      "sameAs": [
+        "https://apps.apple.com/app/id6807143481"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Nodal Monthly",
+          "price": "6.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Nodal Lifetime",
+          "price": "16.99",
+          "priceCurrency": "USD"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Un iPhone puede ejecutar un LLM local?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Apps como Nodal descargan un archivo de modelo abierto en el iPhone y lo ejecutan en el chip del teléfono, así que responde sin conexión. Los modelos pequeños funcionan en cualquier iPhone con iOS 18; los más grandes necesitan 8 GB de memoria."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Con qué LLM local empiezo en el iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Empieza con un modelo de alrededor de 1 GB, como Qwen2.5 1.5B (1,1 GB). Si tu iPhone tiene 6 GB de memoria o más, prueba un modelo 4B como Qwen3 4B (2,5 GB); con 8 GB también cabe Qwen2.5 7B (4,7 GB)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánta memoria necesita un LLM local en el iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En Nodal, los archivos de menos de 2,5 GB funcionan en cualquier iPhone compatible, los de 2,5 a 4 GB necesitan 6 GB de memoria y los de más de 4 GB necesitan 8 GB, como un iPhone 15 Pro o cualquier iPhone 16 o 17."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué velocidad tiene un LLM local en el iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende del teléfono, del modelo y de la longitud del chat. La pantalla Benchmark de Nodal mide cada modelo descargado en tu propio iPhone y muestra el tiempo hasta la primera palabra y los tokens por segundo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta Nodal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nodal se descarga gratis y se desbloquea con un pago: 6,99 USD al mes o 16,99 USD en un solo pago. No hay versión gratuita."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="article-page">
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="top-nav" id="header">
+  <div class="top-nav-pill">
+    <a class="brand" href="/es/">
+      <img class="brand-mark" src="/assets/icon.png" width="28" height="28" alt="">
+      <span class="brand-name">Nodal</span>
+    </a>
+    <nav class="header-nav" aria-label="Navegación principal">
+      <a href="/es/ia-sin-internet-iphone/">IA sin internet</a>
+      <a href="/es/alternativa-privada-chatgpt/">Privacidad</a>
+      <a href="/es/precios/">Precios</a>
+      <a href="/support/">Ayuda</a>
+    </nav>
+    <a class="nav-download" href="https://apps.apple.com/app/id6807143481">Descargar</a>
+  </div>
+</header>
+
+<main id="main">
+  <p class="crumbs"><a href="/es/">Nodal</a> / LLM local en iPhone</p>
+  <h1>Cómo ejecutar un LLM local en tu iPhone</h1>
+  <p class="meta-line">Publicado el 15 de diciembre de 2026. Datos comprobados el 8 de diciembre de 2026. Escrito para iPhone con iOS 18 o posterior.</p>
+
+  <p>Sí, un iPhone puede ejecutar un LLM local: una app descarga el archivo del modelo una vez y el chip del teléfono escribe cada respuesta, sin ningún servidor de por medio. Los modelos pequeños, de 0,2 a 1,3&nbsp;GB, funcionan en cualquier iPhone con iOS 18, mientras que los más grandes necesitan un iPhone con 8&nbsp;GB de memoria, como el iPhone 15 Pro o cualquier iPhone 16 o 17.</p>
+  <p>Los tamaños de archivo y los requisitos de memoria de esta página salen del catálogo de Nodal, una app para iPhone que ejecuta modelos locales.</p>
+
+  <h2>Qué es un LLM local</h2>
+  <p>Un modelo de lenguaje grande (LLM, por sus siglas en inglés) es el tipo de IA que escribe texto: ChatGPT, Gemini y Claude son LLM. Viven en centros de datos, así que cada pregunta viaja por internet. Un LLM local es un modelo abierto más pequeño, como Qwen, Gemma o SmolLM, guardado como archivo en tu propio dispositivo. El teléfono carga el archivo en memoria y genera la respuesta él mismo. Por eso sigue respondiendo en modo avión, y nada de lo que escribes tiene que salir del teléfono.</p>
+  <p>El precio es el tamaño. Un modelo que cabe en un teléfono es mucho más pequeño que uno en la nube, así que sabe menos y falla más en preguntas difíciles. Para escribir en el día a día, reformular, resumir, generar ideas o resolver dudas rápidas, un modelo de 1,5B a 7B suele bastar.</p>
+
+  <h2>Qué modelos caben en cada iPhone</h2>
+  <p>Dos cifras deciden si un modelo funciona en tu teléfono: el <strong>tamaño de descarga</strong> (almacenamiento) y la <strong>memoria</strong> que necesita mientras se ejecuta. Nodal aplica una regla sencilla: un archivo de menos de 2,5&nbsp;GB funciona en cualquier iPhone compatible, uno de 2,5 a 4&nbsp;GB necesita 6&nbsp;GB de memoria y todo lo que pase de 4&nbsp;GB necesita 8&nbsp;GB.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Modelo</th><th>Creador</th><th>Descarga</th><th>Memoria necesaria</th><th>Lee fotos</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>SmolLM2 360M</td><td>Hugging Face</td><td>0,4&nbsp;GB</td><td>Cualquier iPhone con iOS 18</td><td>No</td></tr>
+        <tr><td>Qwen2.5 0.5B</td><td>Alibaba Cloud</td><td>0,5&nbsp;GB</td><td>Cualquier iPhone con iOS 18</td><td>No</td></tr>
+        <tr><td>Gemma 3 1B</td><td>Google</td><td>0,8&nbsp;GB</td><td>Cualquier iPhone con iOS 18</td><td>No</td></tr>
+        <tr><td>Qwen2.5 1.5B</td><td>Alibaba Cloud</td><td>1,1&nbsp;GB</td><td>Cualquier iPhone con iOS 18</td><td>No</td></tr>
+        <tr><td>Qwen3.5 2B</td><td>Alibaba Cloud</td><td>1,9&nbsp;GB</td><td>Cualquier iPhone con iOS 18</td><td>Sí</td></tr>
+        <tr><td>Ministral 3 3B</td><td>Mistral AI</td><td>2,1&nbsp;GB</td><td>Cualquier iPhone con iOS 18</td><td>No</td></tr>
+        <tr><td>Qwen3 4B</td><td>Alibaba Cloud</td><td>2,5&nbsp;GB</td><td>6&nbsp;GB</td><td>No</td></tr>
+        <tr><td>Gemma 3 4B</td><td>Google</td><td>2,5&nbsp;GB</td><td>6&nbsp;GB</td><td>No</td></tr>
+        <tr><td>Qwen3.5 4B</td><td>Alibaba Cloud</td><td>3,4&nbsp;GB</td><td>6&nbsp;GB</td><td>Sí</td></tr>
+        <tr><td>Gemma 4 E2B</td><td>Google</td><td>4,1&nbsp;GB</td><td>6&nbsp;GB</td><td>Sí</td></tr>
+        <tr><td>Qwen2.5 7B</td><td>Alibaba Cloud</td><td>4,7&nbsp;GB</td><td>8&nbsp;GB</td><td>No</td></tr>
+        <tr><td>LFM2.5 8B-A1B</td><td>Liquid AI</td><td>5,2&nbsp;GB</td><td>8&nbsp;GB</td><td>No</td></tr>
+        <tr><td>Gemma 4 E4B</td><td>Google</td><td>6,0&nbsp;GB</td><td>8&nbsp;GB</td><td>Sí</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Los tamaños corresponden a las versiones de 4 bits que descarga Nodal e incluyen el archivo extra «projector», que permite a un modelo leer fotos. El catálogo tiene más que estos trece, y puedes añadir otros desde Hugging Face.</p>
+  <p>¿Cuánta memoria tiene tu iPhone? El iPhone 15 Pro, el iPhone 15 Pro Max y todos los modelos de iPhone 16 e iPhone 17 tienen al menos 8&nbsp;GB, así que pueden ejecutar todo lo anterior. El iPhone 15, el iPhone 15 Plus y el iPhone 14 Pro tienen 6&nbsp;GB. Los iPhone 13 y 14 tienen 4 o 6&nbsp;GB según el modelo. No hace falta que lo busques: en un teléfono con poca memoria, Nodal muestra en el modelo un aviso de que necesita un iPhone con 8&nbsp;GB de memoria, en lugar de dejarte descargar un modelo que se cerraría.</p>
+
+  <h2>GGUF o MLX: qué significa la diferencia para ti</h2>
+  <p>Los modelos locales para dispositivos de Apple suelen venir en dos formatos. <strong>GGUF</strong> es el formato de un solo archivo de llama.cpp, el motor de código abierto que hay detrás de muchas apps de IA local. <strong>MLX</strong> es el framework de aprendizaje automático de código abierto de Apple para sus propios chips, y los modelos MLX suelen venir como una carpeta con varios archivos. Ambos contienen los mismos modelos abiertos, normalmente comprimidos a 4 bits.</p>
+  <p>Las apps suelen elegir uno. PocketPal AI usa modelos GGUF y Locally AI usa modelos MLX (ambos comprobados el 8 de diciembre de 2026). Los modelos de chat y de fotos de Nodal son archivos GGUF, su búsqueda en Hugging Face muestra modelos de chat GGUF y puedes importar un GGUF de un solo archivo desde la app Archivos. En la práctica, la regla es sencilla: elige primero por tamaño de descarga y memoria, y por formato solo si ya tienes un archivo concreto que quieres usar.</p>
+
+  <h2>Cómo configurarlo</h2>
+  <ol>
+    <li>Instala Nodal desde el App Store. Necesita iOS 18 o posterior.</li>
+    <li>Abre el menú y entra en la sección de modelos. Están agrupados por creador: Apple, Alibaba Cloud, Google, Hugging Face, Liquid AI, Mistral AI y otros.</li>
+    <li>Elige un modelo. Cada fila muestra su tamaño, los idiomas con los que se entrenó y, en los grandes, cuánta memoria necesita. En la mayoría de los teléfonos, el modelo marcado como recomendado es Qwen2.5 1.5B, una descarga de 1,1&nbsp;GB.</li>
+    <li>Inicia la descarga y espera a que termine. Puedes pausarla y retomarla más tarde.</li>
+    <li>Vuelve al chat y pregunta algo. Si quieres comprobar que es local, activa antes el modo avión.</li>
+  </ol>
+  <figure class="phone">
+    <img src="/assets/media/ui/models.webp" width="600" height="1304" alt="La pantalla de modelos de Nodal en modo oscuro, con un campo de búsqueda, filtros para leer imágenes y razonar, y modelos agrupados por creador: Apple, Alibaba Cloud, Google, Hugging Face, Liquid AI y Mistral AI" loading="lazy">
+    <figcaption>La pantalla de modelos agrupa los modelos locales por la empresa que los entrenó.</figcaption>
+  </figure>
+
+  <h2>Lo que nadie te cuenta</h2>
+  <ul>
+    <li><strong>La primera descarga es mayor que el modelo.</strong> El control de seguridad de Nodal, que funciona en el propio dispositivo, es un archivo de 0,6&nbsp;GB que se descarga con tu primer modelo, sea cual sea.</li>
+    <li><strong>El almacenamiento necesita margen.</strong> Nodal no empieza una descarga que deje menos de 500&nbsp;MB libres, porque un iPhone completamente lleno deja de funcionar bien.</li>
+    <li><strong>Los datos móviles suman.</strong> Con datos móviles o un punto de acceso personal, Nodal te pregunta antes de cualquier descarga de más de 300&nbsp;MB. Descarga los modelos grandes con wifi.</li>
+    <li><strong>La memoria es un límite infranqueable.</strong> iOS cierra cualquier app que use más memoria de la que el teléfono puede darle. Un modelo demasiado grande no va lento: directamente no funciona.</li>
+    <li><strong>Más grande es más lento.</strong> Un modelo 7B escribe mejor que uno de 1,5B, pero cada palabra cuesta más trabajo, y las sesiones largas con modelos grandes calientan el teléfono.</li>
+  </ul>
+
+  <h2>Mide la velocidad en tu propio teléfono</h2>
+  <p>La velocidad depende del iPhone, del modelo, de la longitud del chat y de lo caliente que esté el teléfono, así que la cifra de otra persona te dice poco. Nodal tiene en el menú una pantalla <strong>Benchmark</strong> que mide los modelos que has descargado en tu propio iPhone. Cada prueba usa la misma instrucción fija, un párrafo que describe un puerto con las primeras luces del día, y da tres datos: cuánto tarda el modelo en abrirse, la espera hasta la primera palabra y los tokens por segundo una vez que empieza a escribir.</p>
+
+  <h2>Cuánto cuesta</h2>
+  <p>Nodal se descarga gratis y se desbloquea con un pago: <strong>6,99&nbsp;USD al mes o 16,99&nbsp;USD en un solo pago</strong> (App Store, comprobado el 8 de diciembre de 2026). No hay versión gratuita, y un solo desbloqueo incluye todos los modelos y todas las funciones. No hay cuenta ni ningún servidor de Nodal que vea tus chats.</p>
+
+  <section class="qa">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Un iPhone puede ejecutar un LLM local?</h3>
+    <p>Sí. Apps como Nodal descargan un archivo de modelo abierto en el iPhone y lo ejecutan en el chip del teléfono, así que responde sin conexión. Los modelos pequeños funcionan en cualquier iPhone con iOS 18; los más grandes necesitan 8&nbsp;GB de memoria.</p>
+    <h3>¿Con qué LLM local empiezo en el iPhone?</h3>
+    <p>Empieza con un modelo de alrededor de 1&nbsp;GB, como Qwen2.5 1.5B (1,1&nbsp;GB). Si tu iPhone tiene 6&nbsp;GB de memoria o más, prueba un modelo 4B como Qwen3 4B (2,5&nbsp;GB); con 8&nbsp;GB también cabe Qwen2.5 7B (4,7&nbsp;GB).</p>
+    <h3>¿Cuánta memoria necesita un LLM local en el iPhone?</h3>
+    <p>En Nodal, los archivos de menos de 2,5&nbsp;GB funcionan en cualquier iPhone compatible, los de 2,5 a 4&nbsp;GB necesitan 6&nbsp;GB de memoria y los de más de 4&nbsp;GB necesitan 8&nbsp;GB, como un iPhone 15 Pro o cualquier iPhone 16 o 17.</p>
+    <h3>¿Qué velocidad tiene un LLM local en el iPhone?</h3>
+    <p>Depende del teléfono, del modelo y de la longitud del chat. La pantalla Benchmark de Nodal mide cada modelo descargado en tu propio iPhone y muestra el tiempo hasta la primera palabra y los tokens por segundo.</p>
+    <h3>¿Cuánto cuesta Nodal?</h3>
+    <p>Nodal se descarga gratis y se desbloquea con un pago: 6,99&nbsp;USD al mes o 16,99&nbsp;USD en un solo pago. No hay versión gratuita.</p>
+  </section>
+
+  <section class="related">
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/es/ia-sin-internet-iphone/">IA sin internet en iPhone</a></li>
+      <li><a href="/es/alternativa-privada-chatgpt/">Una alternativa privada a ChatGPT</a></li>
+      <li><a href="/es/precios/">Cuánto cuesta Nodal</a></li>
+      <li><a href="/local-llm-iphone-16-pro/">LLM locales en el iPhone 16 Pro (en inglés)</a></li>
+      <li><a href="/local-llm-iphone-17-pro/">LLM locales en el iPhone 17 Pro (en inglés)</a></li>
+    </ul>
+  </section>
+
+  <section class="cta">
+    <h2>Ejecuta un modelo local en tu iPhone</h2>
+    <p>6,99&nbsp;USD al mes o 16,99&nbsp;USD en un solo pago. iPhone con iOS 18 o posterior.</p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/app/id6807143481">Descargar en el App Store</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="/es/">
+        <img class="brand-mark" src="/assets/icon.png" width="48" height="48" alt="">
+        <span class="brand-name">Nodal</span>
+      </a>
+      <nav class="footer-nav" aria-label="Pie de página">
+        <ul class="footer-col">
+          <li><a href="/es/ia-sin-internet-iphone/">IA sin internet en iPhone</a></li>
+          <li><a href="/es/alternativa-privada-chatgpt/">Alternativa privada a ChatGPT</a></li>
+          <li><a href="/es/llm-local-iphone/">LLM local en iPhone</a></li>
+          <li><a href="/es/precios/">Precios</a></li>
+          <li><a href="https://apps.apple.com/app/id6807143481">App Store</a></li>
+        </ul>
+        <ul class="footer-col">
+          <li><a href="/support/">Ayuda (en inglés)</a></li>
+          <li><a href="/privacy/">Privacidad (en inglés)</a></li>
+          <li><a href="/terms/">Condiciones (en inglés)</a></li>
+          <li><a href="mailto:hello@usenodal.app">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-legal">También nuestra: <a href="https://usetraversal.app/">Traversal, escritorio remoto para tu Mac en iPhone y iPad</a>.</p>
+    <p class="footer-legal">También en: <a href="/local-llm-iphone/" hreflang="en" lang="en">English</a> &middot; <a href="/de/lokales-llm-iphone/" hreflang="de" lang="de">Deutsch</a> &middot; <a href="/pt-br/llm-local-iphone/" hreflang="pt-BR" lang="pt-BR">Português</a> &middot; <a href="/ja/local-llm-iphone/" hreflang="ja" lang="ja">日本語</a> &middot; <a href="/fr/llm-local-iphone/" hreflang="fr" lang="fr">Français</a></p>
+    <p class="footer-legal">&copy; 2026 Nodal. iPhone es una marca comercial de Apple Inc.</p>
+  </div>
+</footer>
+<script src="/assets/v5d/consent.js?v=5" defer></script>
+</body>
+</html>
